@@ -119,7 +119,7 @@
   }
   async function openFile(p, f) {
     const key = 'f:' + f.path, fresh = !wins[key];
-    const o = mk(key, f.name, p.files.length === 1 ? tile(p) : ftile(f), true);
+    const o = mk(key, p.main === f.path ? p.title : f.name, p.files.length === 1 || p.main === f.path ? tile(p) : ftile(f), true);
     if (!fresh) return;
     const u = url(f.path), dl = o.el.querySelector('.dl'); dl.href = u; dl.setAttribute('download', f.name);
     if (p.main === f.path) {
