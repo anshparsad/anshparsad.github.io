@@ -26,7 +26,7 @@ for (const e of fs.readdirSync(root, { withFileTypes: true })) {
     if (lg) fl = fl.filter(f => f !== lg);
     if (!fl.length) continue;
     const newest = fl.map(f => f.modified).sort().pop();
-    projects.push({ id: e.name, logoFile: lg ? lg.path : '', logo: meta.logo || '', title: meta.title || pretty(e.name), description: meta.description || '', tags: meta.tags || [], date: meta.date || newest.slice(0, 10), files: fl });
+    projects.push({ id: e.name, logoFile: lg ? lg.path : '', logo: meta.logo || '', title: meta.title || pretty(e.name), main: (() => { const m = meta.main ? fl.find(f => f.path === e.name + '/' + meta.main) : fl.find(f => f.path.split('/').length === 2 && /^(index|dashboard)\.html?$/i.test(f.name)); return m ? m.path : ''; })(), description: meta.description || '', tags: meta.tags || [], date: meta.date || newest.slice(0, 10), files: fl });
   } else if (!skip.has(e.name) && !e.name.startsWith('~$')) {
     const st = fs.statSync(full);
     loose.push({ id: e.name, logoFile: '', logo: '', title: pretty(e.name), description: '', tags: [], date: st.mtime.toISOString().slice(0, 10), files: [{ name: e.name, path: e.name, size: st.size, modified: st.mtime.toISOString() }] });
