@@ -65,7 +65,7 @@
     const W = Math.min(key === 'about' ? 820 : 960, innerWidth - 120), H = Math.min(600, innerHeight - 130);
     w.style.cssText = `width:${W}px;height:${H}px;left:${Math.max(10, (innerWidth - W) / 2 + (n % 5) * 24 - 48)}px;top:${Math.max(10, (innerHeight - 48 - H) / 2 + (n % 5) * 24 - 48)}px`;
     n++;
-    w.innerHTML = `<div class="wh">${tileHtml}<span class="ti">${esc(title)}</span>${dl ? `<a class="dl" download>Download</a>` : ''}<button class="mn" aria-label="Minimize">–</button><button class="mx" aria-label="Maximize">▢</button><button class="x" aria-label="Close">✕</button></div><div class="wb"></div>`;
+    w.innerHTML = `<div class="wh">${tileHtml}<span class="ti">${esc(title)}</span><button class="mn" aria-label="Minimize">–</button><button class="mx" aria-label="Maximize">▢</button><button class="x" aria-label="Close">✕</button></div><div class="wb"></div>`;
     document.body.appendChild(w);
     const o = { key, el: w, body: w.querySelector('.wb'), title, tile: tileHtml };
     wins[key] = o;
@@ -121,10 +121,10 @@
     const key = 'f:' + f.path, fresh = !wins[key];
     const o = mk(key, p.main === f.path ? p.title : f.name, p.files.length === 1 || p.main === f.path ? tile(p) : ftile(f), true);
     if (!fresh) return;
-    const u = url(f.path), dl = o.el.querySelector('.dl'); dl.href = u; dl.setAttribute('download', f.name);
+    const u = url(f.path);
     if (p.main === f.path) {
       o.el.classList.add('max');
-      if (p.files.length > 1) { const fb = document.createElement('button'); fb.className = 'fl'; fb.textContent = 'Files (' + (p.files.length - 1) + ')'; fb.onclick = () => openFolder({ ...p, files: p.files }); dl.before(fb); }
+      if (p.files.length > 1) { const fb = document.createElement('button'); fb.className = 'fl'; fb.textContent = 'Files (' + (p.files.length - 1) + ')'; fb.onclick = () => openFolder({ ...p, files: p.files }); o.el.querySelector('.mn').before(fb); }
     }
     pushRecent(p, f);
     const v = o.body, e = ext(f.name), alive = () => !!wins[key];
@@ -132,7 +132,7 @@
     const buf = async () => (await get(u)).arrayBuffer(), txt = async () => (await get(u)).text();
     try {
       if (e === 'pdf') v.innerHTML = `<iframe src="${u}" title="${esc(f.name)}"></iframe>`;
-      else if (e === 'html' || e === 'htm') v.innerHTML = `<iframe src="${u}" sandbox="allow-scripts allow-forms allow-popups allow-same-origin allow-modals allow-downloads" title="${esc(f.name)}"></iframe>`;
+      else if (e === 'html' || e === 'htm') v.innerHTML = `<iframe src="${u}" sandbox="allow-scripts allow-forms allow-popups allow-same-origin allow-modals" title="${esc(f.name)}"></iframe>`;
       else if (['png', 'jpg', 'jpeg', 'gif', 'webp', 'svg'].includes(e)) v.innerHTML = `<img class="pv" src="${u}" alt="${esc(f.name)}">`;
       else if (['mp4', 'webm', 'mov'].includes(e)) v.innerHTML = `<video src="${u}" controls></video>`;
       else if (['mp3', 'wav'].includes(e)) v.innerHTML = `<div class="msg"><audio src="${u}" controls></audio></div>`;
@@ -151,8 +151,8 @@
         await pptxPreview.init(box, { width: w, height: Math.round(w * 9 / 16) }).preview(b);
       } else if (e === 'md') { const t = await txt(); if (!alive()) return; v.innerHTML = `<div class="pad">${marked.parse(t)}</div>`; }
       else if (e === 'txt' || CODE.has(e)) { const t = await txt(); if (!alive()) return; v.innerHTML = `<div class="pad"><pre>${esc(t)}</pre></div>`; }
-      else v.innerHTML = `<div class="msg">No preview for .${esc(e)} files (${sz(f.size)}).<br><a href="${u}" download="${esc(f.name)}">Download ${esc(f.name)}</a></div>`;
-    } catch (err) { if (alive()) v.innerHTML = `<div class="msg">Could not preview this file (${esc(err.message)}).<br><a href="${u}" download="${esc(f.name)}">Download instead</a></div>`; }
+      else v.innerHTML = `<div class="msg">No preview for .${esc(e)} files (${sz(f.size)}).</div>`;
+    } catch (err) { if (alive()) v.innerHTML = `<div class="msg">Could not preview this file (${esc(err.message)}).</div>`; }
   }
 
   // ---------- start menu ----------
