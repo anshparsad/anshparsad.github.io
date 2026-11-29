@@ -1,0 +1,10 @@
+{
+ "title": "TCS Financial Dashboard",
+ "description": "Interactive TCS financial analysis dashboard, FY21 to FY26 (INR crore): revenue, margins, cash flow, ROE, regional mix and peer benchmarks.",
+ "tags": [
+  "Equity Research",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html"
+}
