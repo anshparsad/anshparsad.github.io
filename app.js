@@ -178,5 +178,5 @@
   // ---------- clock ----------
   const tick = () => { const d = new Date(); $('clock').innerHTML = d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + '<br>' + d.toLocaleDateString([], { day: '2-digit', month: '2-digit', year: 'numeric' }); };
   tick(); setInterval(tick, 1000);
-  openAbout();
+  // nothing opens automatically on load
 })();
