@@ -1,7 +1,7 @@
 *{box-sizing:border-box;margin:0}
 html,body{height:100%;overflow:hidden}
 body{font:12px 'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;position:relative;color:#111;
-background:radial-gradient(ellipse at 20% 80%,#0a3fd0 0,transparent 45%),radial-gradient(ellipse at 70% 40%,#1f6bff 0,transparent 50%),linear-gradient(135deg,#dbe8f5,#a9c4e4 60%,#cfdcee)}
+background:#14174f}
 .bloom{position:absolute;inset:0 0 48px 0;width:100%;height:calc(100% - 48px);pointer-events:none}
 .desk{position:absolute;inset:0 0 48px 0;padding:10px;display:grid;grid-auto-flow:column;grid-template-rows:repeat(auto-fill,100px);grid-auto-columns:92px;align-content:start;justify-content:start;gap:2px}
 .ic{width:88px;height:96px;text-align:center;color:#fff;text-shadow:0 1px 3px #000a;padding:6px 2px;border-radius:6px;background:none;border:1px solid transparent;font:inherit;cursor:default;overflow:hidden;line-height:1.2}
@@ -98,3 +98,25 @@ html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;text-rendering:op
 .ic .tile,.tbi{will-change:transform}
 .pin,.row{transition:background .12s cubic-bezier(.2,.8,.2,1)}
 .win *{scroll-behavior:smooth}
+
+/* animated anime wallpaper: Fuji Spring Day (scenery only) */
+.wp{position:absolute;inset:0;overflow:hidden;pointer-events:none}.wp svg{position:absolute;inset:0;width:100%;height:100%}
+.wp .shade{position:absolute;inset:0;background:linear-gradient(90deg,#0a0c2e66,transparent 38%),linear-gradient(0deg,#0006,transparent 25%)}
+.wp .stars circle{animation:tw 3s ease-in-out infinite}.wp .stars .s2,.wp .s2{animation-duration:4.3s;animation-delay:-1s}.wp .stars .s3,.wp .s3{animation-duration:5.6s;animation-delay:-2.5s}.wp rect.s1,rect.s2,rect.s3{animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.3}50%{opacity:1}}
+.wp .glow{animation:gl 6s ease-in-out infinite;transform-box:view-box}@keyframes gl{0%,100%{opacity:.8;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+.wp .cl{animation:dr 120s linear infinite;will-change:transform}.wp .cl.b{animation-duration:80s;animation-direction:reverse}@keyframes dr{from{transform:translateX(-120px)}to{transform:translateX(220px)}}
+.pt i{position:absolute;display:block;width:11px;height:8px;opacity:.85;transform:scale(var(--s));animation:fall var(--d) linear infinite;will-change:transform}
+@keyframes fall{0%{transform:translate3d(0,-5vh,0) rotate(0) scale(var(--s))}100%{transform:translate3d(var(--w),108vh,0) rotate(540deg) scale(var(--s))}}
+@keyframes flt{0%,100%{transform:translate3d(0,0,0);opacity:.2}25%{opacity:1}50%{transform:translate3d(var(--w),-40px,0);opacity:.4}75%{opacity:1}}
+@keyframes rise{0%{transform:translate3d(0,0,0) scale(var(--s));opacity:0}10%{opacity:.9}100%{transform:translate3d(var(--w),-108vh,0) scale(var(--s));opacity:0}}
+@keyframes rain{0%{transform:translate3d(0,-5vh,0)}100%{transform:translate3d(-30px,108vh,0)}}
+@keyframes shoot{0%{transform:translate3d(-100px,-100px,0) rotate(30deg);opacity:0}8%{opacity:1}30%,100%{transform:translate3d(700px,420px,0) rotate(30deg);opacity:0}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes wv{0%,100%{transform:translateX(0)}50%{transform:translateX(-100px)}}
+@keyframes aur{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(-30px);opacity:.7}}
+@keyframes nb{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,-20px)}}
+.isl1,.isl2,.isl3{will-change:transform}
+.pt.fall i{background:linear-gradient(135deg,#fff,#ffb3d0);border-radius:80% 0 80% 0}
+.ic{text-shadow:0 1px 2px #000,0 0 6px #000a,0 0 12px #0006}
+body{background:#4aa3ff}
