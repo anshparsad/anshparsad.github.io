@@ -106,6 +106,11 @@
   function openProject(p) {
     if (!p) return;
     if (p.files.length === 1) return openFile(p, p.files[0]);
+    const mf = p.main && p.files.find(f => f.path === p.main);
+    if (mf) return openFile(p, mf);
+    return openFolder(p);
+  }
+  function openFolder(p) {
     const o = mk('p:' + p.id, p.title, tile(p));
     o.body.innerHTML = `<div style="background:#fff;min-height:100%">${p.description ? `<p class="note" style="padding-top:16px;color:#444">${esc(p.description)}</p>` : ''}<div class="fold">${p.files.map((f, i) => `<button class="ic" data-i="${i}">${ftile(f)}<span class="lbl">${esc(f.name)}</span></button>`).join('')}</div><p class="note">${p.files.length} items · double-click to open${coarse ? '' : ''}</p></div>`;
     const fo = o.body.querySelector('.fold');
@@ -117,13 +122,17 @@
     const o = mk(key, f.name, p.files.length === 1 ? tile(p) : ftile(f), true);
     if (!fresh) return;
     const u = url(f.path), dl = o.el.querySelector('.dl'); dl.href = u; dl.setAttribute('download', f.name);
+    if (p.main === f.path) {
+      o.el.classList.add('max');
+      if (p.files.length > 1) { const fb = document.createElement('button'); fb.className = 'fl'; fb.textContent = 'Files (' + (p.files.length - 1) + ')'; fb.onclick = () => openFolder({ ...p, files: p.files }); dl.before(fb); }
+    }
     pushRecent(p, f);
     const v = o.body, e = ext(f.name), alive = () => !!wins[key];
     v.innerHTML = '<div class="msg">Loading…</div>';
     const buf = async () => (await get(u)).arrayBuffer(), txt = async () => (await get(u)).text();
     try {
       if (e === 'pdf') v.innerHTML = `<iframe src="${u}" title="${esc(f.name)}"></iframe>`;
-      else if (e === 'html' || e === 'htm') v.innerHTML = `<iframe src="${u}" sandbox="allow-scripts allow-forms allow-popups allow-same-origin" title="${esc(f.name)}"></iframe>`;
+      else if (e === 'html' || e === 'htm') v.innerHTML = `<iframe src="${u}" sandbox="allow-scripts allow-forms allow-popups allow-same-origin allow-modals allow-downloads" title="${esc(f.name)}"></iframe>`;
       else if (['png', 'jpg', 'jpeg', 'gif', 'webp', 'svg'].includes(e)) v.innerHTML = `<img class="pv" src="${u}" alt="${esc(f.name)}">`;
       else if (['mp4', 'webm', 'mov'].includes(e)) v.innerHTML = `<video src="${u}" controls></video>`;
       else if (['mp3', 'wav'].includes(e)) v.innerHTML = `<div class="msg"><audio src="${u}" controls></audio></div>`;
