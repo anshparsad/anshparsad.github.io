@@ -87,3 +87,14 @@ background:radial-gradient(ellipse at 20% 80%,#0a3fd0 0,transparent 45%),radial-
 
 /* custom sword cursor (desktop only; touch devices ignore it) */
 html,body,*,*::before,*::after,a,button,input,textarea,select,[role=button]{cursor:url(cursor.png) 2 2,auto !important}
+
+/* smoothness polish */
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.win{will-change:transform,opacity;backface-visibility:hidden;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+.win.drag{animation:none;transition:none;will-change:left,top}
+.win.closing{animation-timing-function:cubic-bezier(.4,0,1,1)}
+.start:not([hidden]){animation-timing-function:cubic-bezier(.2,.8,.2,1);will-change:transform,opacity}
+.ic,.ic .tile,.tbi,.pin .tile,.row .tile,.chip,.pin,.row,.wh button{transition-timing-function:cubic-bezier(.2,.8,.2,1)}
+.ic .tile,.tbi{will-change:transform}
+.pin,.row{transition:background .12s cubic-bezier(.2,.8,.2,1)}
+.win *{scroll-behavior:smooth}
