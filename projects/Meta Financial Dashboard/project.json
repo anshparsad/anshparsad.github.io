@@ -1,0 +1,10 @@
+{
+ "title": "Meta Financial Dashboard",
+ "description": "Interactive Meta Platforms financial analysis dashboard, FY2020 to FY2025 (USD millions): revenue, margins, free cash flow, ROE and regional mix.",
+ "tags": [
+  "Equity Research",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html"
+}
