@@ -1,5 +1,27 @@
 [
  {
+  "id": "Meta Financial Dashboard",
+  "logoFile": "",
+  "logo": "",
+  "title": "Meta Financial Dashboard",
+  "main": "Meta Financial Dashboard/dashboard.html",
+  "description": "Interactive Meta Platforms financial analysis dashboard, FY2020 to FY2025 (USD millions): revenue, margins, free cash flow, ROE and regional mix.",
+  "tags": [
+   "Equity Research",
+   "Financial Analysis",
+   "Dashboard"
+  ],
+  "date": "2026-11-29",
+  "files": [
+   {
+    "name": "dashboard.html",
+    "path": "Meta Financial Dashboard/dashboard.html",
+    "size": 208289,
+    "modified": "2026-11-29T17:02:46.523Z"
+   }
+  ]
+ },
+ {
   "id": "TCS Financial Dashboard",
   "logoFile": "",
   "logo": "",
@@ -17,7 +39,7 @@
     "name": "dashboard.html",
     "path": "TCS Financial Dashboard/dashboard.html",
     "size": 218797,
-    "modified": "2026-11-29T17:02:23.296Z"
+    "modified": "2026-11-29T17:02:46.524Z"
    }
   ]
  }
