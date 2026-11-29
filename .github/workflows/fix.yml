@@ -1,0 +1,21 @@
+name: fix-names
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: strip upload prefixes
+        run: |
+          for f in [0-9]*-*; do
+            [ -f "$f" ] || continue
+            mv -f "$f" "$(echo "$f" | sed -E 's/^[0-9]+-//')"
+          done
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add -A
+          git diff --cached --quiet || git commit -m "fix file names" && git push
