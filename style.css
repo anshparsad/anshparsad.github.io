@@ -147,3 +147,5 @@ body:has(.win.max) .wp *,body:has(.win.drag) .wp *{animation-play-state:paused!i
 .tb{background:linear-gradient(180deg,#ffffffbf,#e6eefaa6)}
 
 .wh button.fl{width:auto;padding:0 12px;height:26px;border-radius:5px;background:#ffffffa6;border:1px solid #ffffff99;font-size:12px;color:#222;margin-right:6px}.wh button.fl:hover{background:#fffd}
+
+.wh a.dl{display:none!important}
