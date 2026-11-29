@@ -79,8 +79,10 @@
       if (e.target.closest('button,a') || w.classList.contains('max')) return;
       const r = w.getBoundingClientRect(), dx = e.clientX - r.left, dy = e.clientY - r.top;
       hd.setPointerCapture(e.pointerId);
-      hd.onpointermove = m => { w.style.left = Math.max(-r.width + 80, Math.min(innerWidth - 80, m.clientX - dx)) + 'px'; w.style.top = Math.max(0, Math.min(innerHeight - 90, m.clientY - dy)) + 'px'; };
-      hd.onpointerup = () => { hd.onpointermove = null; hd.onpointerup = null; };
+      let raf = 0, mx = 0, my = 0; w.classList.add('drag');
+      const apply = () => { raf = 0; w.style.left = Math.max(-r.width + 80, Math.min(innerWidth - 80, mx - dx)) + 'px'; w.style.top = Math.max(0, Math.min(innerHeight - 90, my - dy)) + 'px'; };
+      hd.onpointermove = m => { mx = m.clientX; my = m.clientY; if (!raf) raf = requestAnimationFrame(apply); };
+      hd.onpointerup = () => { hd.onpointermove = null; hd.onpointerup = null; w.classList.remove('drag'); };
     };
     show(o); return o;
   }
