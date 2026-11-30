@@ -17,7 +17,7 @@
     "name": "dashboard.html",
     "path": "Meta Financial Dashboard/dashboard.html",
     "size": 207631,
-    "modified": "2026-11-30T13:10:26.551Z"
+    "modified": "2026-11-30T13:13:22.314Z"
    }
   ]
  },
@@ -27,123 +27,40 @@
   "logo": "",
   "title": "Netflix Earnings Dashboard",
   "main": "Netflix Earnings Dashboard/dashboard.html",
-  "description": "",
-  "tags": [],
+  "description": "Interactive Netflix, Inc. (NFLX) earnings forecasting and quarterly results analysis: dashboard, Excel model, Word report and PPT deck.",
+  "tags": [
+   "Earnings Analysis",
+   "Forecasting",
+   "Dashboard"
+  ],
   "date": "2026-11-30",
   "files": [
    {
     "name": "dashboard.html",
     "path": "Netflix Earnings Dashboard/dashboard.html",
     "size": 171673,
-    "modified": "2026-11-30T13:10:26.552Z"
+    "modified": "2026-11-30T13:13:22.314Z"
    },
    {
-    "name": "report-1.jpg64",
-    "path": "Netflix Earnings Dashboard/report-1.jpg64",
-    "size": 247525,
-    "modified": "2026-11-30T13:10:26.553Z"
-   },
-   {
-    "name": "report-2.jpg64",
-    "path": "Netflix Earnings Dashboard/report-2.jpg64",
-    "size": 246385,
-    "modified": "2026-11-30T13:10:26.554Z"
-   },
-   {
-    "name": "report-3.jpg64",
-    "path": "Netflix Earnings Dashboard/report-3.jpg64",
-    "size": 240257,
-    "modified": "2026-11-30T13:10:26.556Z"
-   },
-   {
-    "name": "report-4.jpg64",
-    "path": "Netflix Earnings Dashboard/report-4.jpg64",
-    "size": 245029,
-    "modified": "2026-11-30T13:10:26.557Z"
-   },
-   {
-    "name": "report-5.jpg64",
-    "path": "Netflix Earnings Dashboard/report-5.jpg64",
-    "size": 134129,
-    "modified": "2026-11-30T13:10:26.558Z"
-   },
-   {
-    "name": "report.html",
+    "name": "NFLX_Quarterly_Results_Analysis.docx.html",
     "path": "Netflix Earnings Dashboard/report.html",
-    "size": 1099,
-    "modified": "2026-11-30T13:10:26.558Z"
+    "size": 180029,
+    "modified": "2026-11-30T13:13:22.320Z",
+    "cat": "Word"
    },
    {
-    "name": "slide-01.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-01.jpg64",
-    "size": 93213,
-    "modified": "2026-11-30T13:10:26.558Z"
-   },
-   {
-    "name": "slide-02.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-02.jpg64",
-    "size": 160025,
-    "modified": "2026-11-30T13:10:26.559Z"
-   },
-   {
-    "name": "slide-03.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-03.jpg64",
-    "size": 171385,
-    "modified": "2026-11-30T13:10:26.560Z"
-   },
-   {
-    "name": "slide-04.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-04.jpg64",
-    "size": 165641,
-    "modified": "2026-11-30T13:10:26.560Z"
-   },
-   {
-    "name": "slide-05.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-05.jpg64",
-    "size": 137557,
-    "modified": "2026-11-30T13:10:26.561Z"
-   },
-   {
-    "name": "slide-06.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-06.jpg64",
-    "size": 144209,
-    "modified": "2026-11-30T13:10:26.562Z"
-   },
-   {
-    "name": "slide-07.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-07.jpg64",
-    "size": 158105,
-    "modified": "2026-11-30T13:10:26.563Z"
-   },
-   {
-    "name": "slide-08.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-08.jpg64",
-    "size": 160265,
-    "modified": "2026-11-30T13:10:26.563Z"
-   },
-   {
-    "name": "slide-09.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-09.jpg64",
-    "size": 156525,
-    "modified": "2026-11-30T13:10:26.564Z"
-   },
-   {
-    "name": "slide-10.jpg64",
-    "path": "Netflix Earnings Dashboard/slide-10.jpg64",
-    "size": 163521,
-    "modified": "2026-11-30T13:10:26.565Z"
-   },
-   {
-    "name": "slides.html",
+    "name": "NFLX_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Netflix Earnings Dashboard/slides.html",
-    "size": 1868,
-    "modified": "2026-11-30T13:10:26.565Z"
+    "size": 90004,
+    "modified": "2026-11-30T13:13:22.326Z",
+    "cat": "PowerPoint"
    },
    {
-    "name": "workbook.html",
+    "name": "NFLX_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Netflix Earnings Dashboard/workbook.html",
-    "size": 14968,
-    "modified": "2026-11-30T13:10:26.565Z"
+    "size": 67500,
+    "modified": "2026-11-30T13:13:22.326Z",
+    "cat": "Excel"
    }
   ]
  },
@@ -165,7 +82,7 @@
     "name": "dashboard.html",
     "path": "TCS Financial Dashboard/dashboard.html",
     "size": 218126,
-    "modified": "2026-11-30T13:10:26.566Z"
+    "modified": "2026-11-30T13:13:22.327Z"
    }
   ]
  }
