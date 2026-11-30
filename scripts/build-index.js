@@ -24,6 +24,9 @@ for (const e of fs.readdirSync(root, { withFileTypes: true })) {
     let fl = files(full).map(f => ({ ...f, path: e.name + '/' + f.path }));
     const lg = fl.find(f => /^(logo|icon)\.(png|jpe?g|svg|webp)$/i.test(f.name) && f.path.split('/').length === 2);
     if (lg) fl = fl.filter(f => f !== lg);
+    fl = fl.filter(f => !/\.jpg64$/i.test(f.name));
+    const fm = meta.fileMeta || {};
+    fl = fl.map(f => { const o = fm[f.path.slice(e.name.length + 1)]; return o ? { ...f, ...o } : f; });
     if (!fl.length) continue;
     const newest = fl.map(f => f.modified).sort().pop();
     projects.push({ id: e.name, logoFile: lg ? lg.path : '', logo: meta.logo || '', title: meta.title || pretty(e.name), main: (() => { const m = meta.main ? fl.find(f => f.path === e.name + '/' + meta.main) : fl.find(f => f.path.split('/').length === 2 && /^(index|dashboard)\.html?$/i.test(f.name)); return m ? m.path : ''; })(), description: meta.description || '', tags: meta.tags || [], date: meta.date || newest.slice(0, 10), files: fl });
