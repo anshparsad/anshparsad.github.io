@@ -103,31 +103,49 @@
       + (links.length ? `<p style="margin-top:20px">${links.map(l => `<a class="chip" style="text-decoration:none;margin-right:6px" target="_blank" rel="noopener" href="${esc(l[1])}">${l[0]}</a>`).join('')}</p>` : '')
       + (projects.length ? `<p class="note" style="padding:20px 0 0">${projects.length} project${projects.length === 1 ? '' : 's'} on this desktop.</p>` : '') + '</div>';
   }
-  function openProject(p) {
-    if (!p) return;
-    if (p.files.length === 1) return openFile(p, p.files[0]);
-    const mf = p.main && p.files.find(f => f.path === p.main);
-    if (mf) return openFile(p, mf);
-    return openFolder(p);
-  }
-  function openFolder(p) {
+  function openProject(p) { if (p) openCompany(p); }
+  const CATICON = { Dashboard: 'icons/dash.svg', Excel: 'icons/excel.svg', Word: 'icons/word.svg', PowerPoint: 'icons/ppt.svg' };
+  function openCompany(p) {
     const o = mk('p:' + p.id, p.title, tile(p));
-    o.body.innerHTML = `<div style="background:#fff;min-height:100%">${p.description ? `<p class="note" style="padding-top:16px;color:#444">${esc(p.description)}</p>` : ''}<div class="fold">${p.files.map((f, i) => `<button class="ic" data-i="${i}">${ftile(f)}<span class="lbl">${esc(f.name)}</span></button>`).join('')}</div><p class="note">${p.files.length} items · double-click to open${coarse ? '' : ''}</p></div>`;
-    const fo = o.body.querySelector('.fold');
-    fo.onclick = e => { const b = e.target.closest('.ic'); if (!b) return; fo.querySelectorAll('.ic').forEach(x => x.classList.toggle('sel', x === b)); if (coarse) openFile(p, p.files[+b.dataset.i]); };
-    fo.ondblclick = e => { const b = e.target.closest('.ic'); if (b) openFile(p, p.files[+b.dataset.i]); };
+    o.el.classList.add('max', 'cov');
+    if (o._covInit) return;
+    o._covInit = true;
+    const catOf = f => (p.main === f.path || ['html', 'htm'].includes(ext(f.name))) ? 'Dashboard' : kind(f.name);
+    const order = ['Dashboard', 'Excel', 'Word', 'PowerPoint'];
+    const cats = {};
+    p.files.forEach(f => { const c = catOf(f); (cats[c] = cats[c] || []).push(f); });
+    const names = order.filter(c => cats[c]).concat(Object.keys(cats).filter(c => !order.includes(c)));
+    o.body.innerHTML = '<div class="cov-bd"><div class="cov-list">'
+      + names.map(c => `<div class="cov-grp">${CATICON[c] ? `<img src="${CATICON[c]}" alt="">` : ''}${esc(c === 'PowerPoint' ? 'PPT' : c)}<em>${cats[c].length}</em></div>`
+        + cats[c].map(f => `<button class="cov-li" data-path="${esc(f.path)}">${CATICON[c] ? `<img src="${CATICON[c]}" alt="">` : ftile(f)}<span class="cov-tt"><b>${esc(p.main === f.path ? p.title : f.name)}</b><small>${esc(c)} · ${sz(f.size)}</small></span></button>`).join('')).join('')
+      + '<div class="cov-note">View only. Files open inside this window, there are no download options.</div></div>'
+      + '<div class="cov-pv"><div class="cov-ph"><span class="cov-pt"></span><button class="cov-open">Open</button></div><div class="cov-body"></div></div></div>';
+    const body = o.body;
+    const sel = f => {
+      if (!f) return;
+      body.querySelectorAll('.cov-li').forEach(x => x.classList.toggle('on', x.dataset.path === f.path));
+      body.querySelector('.cov-pt').textContent = p.main === f.path ? p.title : f.name;
+      body.querySelector('.cov-open').onclick = () => openFile(p, f);
+      const tok = o._tok = (o._tok || 0) + 1;
+      renderFile(body.querySelector('.cov-body'), p, f, () => wins[o.key] && o._tok === tok);
+    };
+    body.querySelector('.cov-list').onclick = e => { const b = e.target.closest('.cov-li'); if (b) sel(p.files.find(f => f.path === b.dataset.path)); };
+    sel((p.main && p.files.find(f => f.path === p.main)) || p.files[0]);
+    pushRecent(p, p.files[0]);
   }
   async function openFile(p, f) {
     const key = 'f:' + f.path, fresh = !wins[key];
-    const o = mk(key, p.main === f.path ? p.title : f.name, p.files.length === 1 || p.main === f.path ? tile(p) : ftile(f), true);
+    const o = mk(key, p.main === f.path ? p.title : f.name, p.files.length === 1 || p.main === f.path ? tile(p) : ftile(f));
     if (!fresh) return;
-    const u = url(f.path);
     if (p.main === f.path) {
       o.el.classList.add('max');
-      if (p.files.length > 1) { const fb = document.createElement('button'); fb.className = 'fl'; fb.textContent = 'Files (' + (p.files.length - 1) + ')'; fb.onclick = () => openFolder({ ...p, files: p.files }); o.el.querySelector('.mn').before(fb); }
+      if (p.files.length > 1) { const fb = document.createElement('button'); fb.className = 'fl'; fb.textContent = 'Files (' + (p.files.length - 1) + ')'; fb.onclick = () => openCompany(p); o.el.querySelector('.mn').before(fb); }
     }
     pushRecent(p, f);
-    const v = o.body, e = ext(f.name), alive = () => !!wins[key];
+    await renderFile(o.body, p, f, () => !!wins[key]);
+  }
+  async function renderFile(v, p, f, alive) {
+    const u = url(f.path), e = ext(f.name);
     v.innerHTML = '<div class="msg">Loading…</div>';
     const buf = async () => (await get(u)).arrayBuffer(), txt = async () => (await get(u)).text();
     try {
