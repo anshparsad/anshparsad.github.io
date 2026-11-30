@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NFLX Earnings Forecasting Presentation (PPT)</title>
+<style>*{box-sizing:border-box;margin:0}body{font-family:"Segoe UI",system-ui,sans-serif;background:#202124;color:#e8eaed;display:flex;flex-direction:column;height:100vh}
+header{padding:10px 16px;display:flex;gap:10px;align-items:baseline;background:#2d2e31;border-bottom:1px solid #3c4043}
+header b{font-size:14px}header span{color:#9aa0a6;font-size:12px}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:14px;min-height:0}
+img{max-width:100%;max-height:100%;box-shadow:0 4px 18px rgba(0,0,0,.5);background:#fff}
+footer{display:flex;gap:12px;align-items:center;justify-content:center;padding:12px;background:#2d2e31}
+button{padding:6px 18px;border-radius:16px;border:1px solid #5f6368;background:#303134;color:#e8eaed;cursor:pointer;font-size:13px}
+button:hover{background:#3c4043}</style></head><body>
+<header><b>NFLX_Earnings_Forecasting_Presentation.pptx</b><span>view-only preview</span></header>
+<main><img id="s" alt=""></main>
+<footer><button id="prev">&larr; Prev</button><span id="n"></span><button id="next">Next &rarr;</button></footer>
+<script>const N=10;let i=1;const img=document.getElementById('s'),n=document.getElementById('n');
+function show(){fetch('slide-'+(i<10?'0':'')+i+'.jpg64').then(r=>r.text()).then(t=>img.src='data:image/jpeg;base64,'+t);n.textContent='Slide '+i+' / '+N;document.getElementById('prev').disabled=i===1;document.getElementById('next').disabled=i===N}
+document.getElementById('prev').onclick=()=>{if(i>1){i--;show()}};document.getElementById('next').onclick=()=>{if(i<N){i++;show()}};
+document.onkeydown=e=>{if(e.key==='ArrowRight'&&i<N){i++;show()}if(e.key==='ArrowLeft'&&i>1){i--;show()}};show()</script>
+</body></html>
