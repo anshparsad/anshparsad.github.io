@@ -1,27 +1,5 @@
 [
  {
-  "id": "Netflix Earnings Dashboard",
-  "logoFile": "",
-  "logo": "",
-  "title": "Netflix Earnings Dashboard",
-  "main": "Netflix Earnings Dashboard/dashboard.html",
-  "description": "Interactive Netflix, Inc. (NFLX) earnings forecasting and quarterly results analysis dashboard, 10 pages: revenue, subscriber and margin trends with forward estimates.",
-  "tags": [
-   "Earnings Analysis",
-   "Forecasting",
-   "Dashboard"
-  ],
-  "date": "2026-11-30",
-  "files": [
-   {
-    "name": "dashboard.html",
-    "path": "Netflix Earnings Dashboard/dashboard.html",
-    "size": 171672,
-    "modified": "2026-11-30T12:29:00.000Z"
-   }
-  ]
- },
- {
   "id": "Meta Financial Dashboard",
   "logoFile": "",
   "logo": "",
@@ -33,13 +11,37 @@
    "Financial Analysis",
    "Dashboard"
   ],
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "files": [
    {
     "name": "dashboard.html",
     "path": "Meta Financial Dashboard/dashboard.html",
-    "size": 208288,
-    "modified": "2026-11-29T17:10:54.556Z"
+    "size": 207631,
+    "modified": "2026-11-30T13:06:09.725Z"
+   }
+  ]
+ },
+ {
+  "id": "Netflix Earnings Dashboard",
+  "logoFile": "",
+  "logo": "",
+  "title": "Netflix Earnings Dashboard",
+  "main": "Netflix Earnings Dashboard/dashboard.html",
+  "description": "",
+  "tags": [],
+  "date": "2026-11-30",
+  "files": [
+   {
+    "name": "dashboard.html",
+    "path": "Netflix Earnings Dashboard/dashboard.html",
+    "size": 171673,
+    "modified": "2026-11-30T13:06:09.726Z"
+   },
+   {
+    "name": "report-1.jpg64",
+    "path": "Netflix Earnings Dashboard/report-1.jpg64",
+    "size": 247525,
+    "modified": "2026-11-30T13:06:09.727Z"
    }
   ]
  },
@@ -55,13 +57,13 @@
    "Financial Analysis",
    "Dashboard"
   ],
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "files": [
    {
     "name": "dashboard.html",
     "path": "TCS Financial Dashboard/dashboard.html",
-    "size": 218796,
-    "modified": "2026-11-29T17:10:54.556Z"
+    "size": 218126,
+    "modified": "2026-11-30T13:06:09.728Z"
    }
   ]
  }
