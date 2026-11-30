@@ -184,3 +184,57 @@ body:has(.win.max) .wp *,body:has(.win.drag) .wp *{animation-play-state:paused!i
 .cov-body::before{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:3px solid #cfd8e8;border-top-color:#0078d4;animation:spn .7s linear infinite;z-index:0}
 .cov-body iframe{z-index:1}
 @keyframes spn{to{transform:rotate(360deg)}}
+/* ===== pro polish v1 ===== */
+:root{--ac:#0f6cbd;--tx:#1b2433;--mu:#5b6578;--ln:#ffffff80}
+body{font:13px/1.35 'Segoe UI Variable Text','Segoe UI',Inter,system-ui,-apple-system,Roboto,sans-serif;letter-spacing:-.003em;-webkit-font-smoothing:antialiased;color:var(--tx)}
+/* desktop icons */
+.ic{border-radius:8px;font-size:12px;font-weight:500;transition:background .12s,border-color .12s}
+.tile{box-shadow:0 1px 2px #0003,0 6px 14px #0b1b4a30;border-radius:12px}
+.ic .tile{width:50px;height:50px}
+/* window chrome */
+.win{border-radius:12px;border:0;box-shadow:0 0 0 1px #0b1b4a1f,0 2px 6px #0b1b4a26,0 28px 70px #0b1b4a47}
+.win.max{border-radius:0;box-shadow:none}
+.wh{height:40px;padding-left:14px;gap:10px;background:linear-gradient(180deg,#ffffffd9,#f2f6fcc0);border-bottom:1px solid #0b1b4a14}
+.wh .ti{font-size:12.5px;font-weight:600;color:var(--tx)}
+.wh button{width:46px;height:40px;font-size:13px;color:#2b3445;transition:background .1s}
+.wh button:hover{background:#0b1b4a14}
+.wh button.x:hover{background:#c42b1c;color:#fff}
+.win:not(.max) .wh button.x{border-top-right-radius:12px}
+/* sidebar */
+.cov-list{width:288px;padding:14px 10px 10px;background:linear-gradient(180deg,#ffffff70,#ffffff3d);border-right:1px solid #0b1b4a12}
+.cov-grp{text-transform:none;letter-spacing:0;font-size:11.5px;font-weight:600;color:var(--mu);padding:12px 10px 6px}
+.cov-grp em{background:none;padding:0;font-size:11px;font-weight:500;color:#8892a6}
+.cov-li{position:relative;background:none;box-shadow:none;border-radius:8px;padding:8px 10px;margin-bottom:2px;transition:background .12s}
+.cov-li:hover{background:#ffffffa6}
+.cov-li b{font-size:12.5px;font-weight:600;color:var(--tx)}
+.cov-li small{font-size:11px;color:var(--mu)}
+.cov-li.on{background:#ffffffe6;box-shadow:0 1px 3px #0b1b4a1f}
+.cov-li.on::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:var(--ac)}
+.cov-note{font-size:11px;color:var(--mu);border-top:1px solid #0b1b4a12;padding:12px 8px 2px}
+/* preview pane */
+.cov-pv{padding:16px 20px 18px}
+.cov-ph{margin-bottom:12px}
+.cov-pt{font-size:16px;font-weight:600;letter-spacing:-.01em}
+.cov-open{background:#ffffffd9;color:var(--ac);border:1px solid #0b1b4a1f;box-shadow:0 1px 2px #0b1b4a14;padding:7px 18px;font-weight:600;border-radius:8px;transition:background .12s}
+.cov-open:hover{background:#fff}
+.cov-body{border-radius:10px;box-shadow:0 0 0 1px #0b1b4a1a,0 8px 24px #0b1b4a1f}
+/* taskbar */
+.tb{height:48px;background:linear-gradient(180deg,#f4f7fcc4,#e7edf8b8);border-top:1px solid #ffffffb0;box-shadow:0 -1px 0 #0b1b4a14;gap:4px}
+.tbi{width:40px;height:38px;border-radius:8px;transition:background .12s}
+.tbi:hover{background:#ffffffa6}
+.tbi.app.act{background:#ffffffbf;box-shadow:0 1px 2px #0b1b4a1a}
+.tbi.app::after{width:6px;height:3px;margin-left:-3px;bottom:3px;background:#8a94a6;transition:width .15s,margin .15s}
+.tbi.app.act::after{width:16px;margin-left:-8px;background:var(--ac)}
+.clock{font-size:12px;font-variant-numeric:tabular-nums;color:var(--tx);right:16px;top:7px}
+/* start */
+.start{width:min(600px,calc(100vw - 16px));border-radius:16px;padding:24px 24px 0;box-shadow:0 0 0 1px #0b1b4a1f,0 30px 80px #0b1b4a52}
+.start input{border:1px solid #0b1b4a1f;box-shadow:0 1px 2px #0b1b4a12 inset;padding:11px 18px;font-size:13px;background:#ffffffe6}
+.start input:focus{outline:2px solid var(--ac);outline-offset:1px;border-color:transparent}
+.start h4{font-size:12.5px;font-weight:600;color:var(--tx);margin:14px 0 8px}
+.pin,.row{border-radius:10px;transition:background .12s}
+.pin:hover,.row:hover{background:#ffffffd9}
+.pin .tile{width:44px;height:44px}
+.row small{color:var(--mu)}
+.who{display:flex;align-items:center;gap:10px;margin:18px -24px 0;padding:14px 24px;background:#0b1b4a0d;border-top:1px solid #0b1b4a14;font-weight:600;color:var(--tx)}
+.who::before{content:"";width:30px;height:30px;border-radius:50%;background:url(profile.jpg) center/cover;box-shadow:0 0 0 2px #fff}
+.tbi.startb,.tbi.startb:hover{background:linear-gradient(135deg,#0078d4,#38a1ff)}.tbi.startb:hover{filter:brightness(1.1)}
