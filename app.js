@@ -110,7 +110,7 @@
     o.el.classList.add('max', 'cov');
     if (o._covInit) return;
     o._covInit = true;
-    const catOf = f => (p.main === f.path || ['html', 'htm'].includes(ext(f.name))) ? 'Dashboard' : kind(f.name);
+    const catOf = f => f.cat || ((p.main === f.path || ['html', 'htm'].includes(ext(f.name))) ? 'Dashboard' : kind(f.name));
     const order = ['Dashboard', 'Excel', 'Word', 'PowerPoint'];
     const cats = {};
     p.files.forEach(f => { const c = catOf(f); (cats[c] = cats[c] || []).push(f); });
