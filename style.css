@@ -181,3 +181,6 @@ body:has(.win.max) .wp *,body:has(.win.drag) .wp *{animation-play-state:paused!i
 .win.closing{animation:winOut .13s cubic-bezier(.4,0,1,1) forwards!important}
 .cov-list,.cov-body,.docwrap{contain:content}
 .cov-li{content-visibility:auto;contain-intrinsic-size:auto 52px}
+.cov-body::before{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:3px solid #cfd8e8;border-top-color:#0078d4;animation:spn .7s linear infinite;z-index:0}
+.cov-body iframe{z-index:1}
+@keyframes spn{to{transform:rotate(360deg)}}
