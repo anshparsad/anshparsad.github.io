@@ -1,11 +1,28 @@
 {
  "title": "Coca-Cola Earnings Dashboard",
  "main": "dashboard.html",
- "description": "Interactive The Coca-Cola Company (NYSE: KO) earnings forecasting and quarterly results analysis dashboard.",
+ "description": "Interactive The Coca-Cola Company (NYSE: KO) earnings forecasting and quarterly results analysis: dashboard, Excel model, Word report and PPT deck.",
  "tags": [
   "Earnings Analysis",
   "Forecasting",
   "Dashboard"
  ],
- "date": "2026-11-30"
+ "date": "2026-11-30",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "KO_Earnings_Forecasting_Quarterly_Results.xlsx.html",
+   "cat": "Excel",
+   "size": 115759
+  },
+  "report.html": {
+   "name": "KO_Quarterly_Results_Analysis.docx.html",
+   "cat": "Word",
+   "size": 205506
+  },
+  "slides.html": {
+   "name": "KO_Earnings_Forecasting_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 89650
+  }
+ }
 }
