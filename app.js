@@ -104,7 +104,7 @@
       + (projects.length ? `<p class="note" style="padding:20px 0 0">${projects.length} project${projects.length === 1 ? '' : 's'} on this desktop.</p>` : '') + '</div>';
   }
   function openProject(p) { if (p) openCompany(p); }
-  const CATICON = { Dashboard: 'icons/dash.svg', Excel: 'icons/excel.svg', Word: 'icons/word.svg', PowerPoint: 'icons/ppt.svg' };
+  const CATICON = { Dashboard: 'icon-dash.svg', Excel: 'icon-excel.svg', Word: 'icon-word.svg', PowerPoint: 'icon-ppt.svg' };
   function openCompany(p) {
     const o = mk('p:' + p.id, p.title, tile(p));
     o.el.classList.add('max', 'cov');
