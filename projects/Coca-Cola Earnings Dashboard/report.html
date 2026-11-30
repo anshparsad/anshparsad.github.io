@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KO Quarterly Results Analysis (Word report)</title>
+<style>*{box-sizing:border-box;margin:0}body{font-family:"Segoe UI",system-ui,sans-serif;background:#e8eaed}
+header{background:#fff;border-bottom:1px solid #e5e7eb;padding:10px 16px;position:sticky;top:0;z-index:5;display:flex;gap:10px;align-items:baseline}
+header b{font-size:14px}header span{color:#6b7280;font-size:12px}
+.page{max-width:900px;margin:18px auto;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.page img{width:100%;display:block}</style></head><body>
+<header><b>KO_Quarterly_Results_Analysis.docx</b><span>view-only preview</span></header>
+<div id="pages"></div>
+<script>const N=5,p=document.getElementById('pages');for(let i=1;i<=N;i++){const d=document.createElement('div');d.className='page';const m=new Image();m.loading='lazy';fetch('report-'+i+'.jpg64').then(r=>r.text()).then(t=>m.src='data:image/jpeg;base64,'+t);m.alt='Page '+i;d.appendChild(m);p.appendChild(d)}</script>
+</body></html>
