@@ -11,13 +11,31 @@
    "Financial Analysis",
    "Dashboard"
   ],
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "files": [
    {
     "name": "dashboard.html",
     "path": "Meta Financial Dashboard/dashboard.html",
     "size": 207631,
-    "modified": "2026-11-29T17:41:41.648Z"
+    "modified": "2026-11-30T12:31:20.364Z"
+   }
+  ]
+ },
+ {
+  "id": "Netflix Earnings Dashboard",
+  "logoFile": "",
+  "logo": "",
+  "title": "Netflix Earnings Dashboard",
+  "main": "",
+  "description": "",
+  "tags": [],
+  "date": "2026-11-30",
+  "files": [
+   {
+    "name": "dashboard.html",
+    "path": "Netflix Earnings Dashboard/projects/Netflix Earnings Dashboard/dashboard.html",
+    "size": 1,
+    "modified": "2026-11-30T12:31:20.365Z"
    }
   ]
  },
@@ -33,13 +51,13 @@
    "Financial Analysis",
    "Dashboard"
   ],
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "files": [
    {
     "name": "dashboard.html",
     "path": "TCS Financial Dashboard/dashboard.html",
     "size": 218126,
-    "modified": "2026-11-29T17:41:41.649Z"
+    "modified": "2026-11-30T12:31:20.365Z"
    }
   ]
  }
