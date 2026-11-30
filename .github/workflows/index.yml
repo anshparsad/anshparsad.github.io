@@ -3,7 +3,7 @@ on:
   push:
     paths: ['projects/**']
 concurrency:
-  group: update-project-list
+  group: repo-writes
   cancel-in-progress: false
 permissions:
   contents: write
@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: node scripts/build-index.js
       - run: |
           git config user.name "portfolio-bot"
