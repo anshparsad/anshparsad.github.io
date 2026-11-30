@@ -172,3 +172,12 @@ body:has(.win.max) .wp *,body:has(.win.drag) .wp *{animation-play-state:paused!i
 .cov-body{flex:1;min-height:0;background:#fff;border-radius:14px;overflow:auto;box-shadow:0 14px 36px #1e3a8a2e,inset 0 0 0 1px #fff;position:relative}
 .cov-body iframe{position:absolute;inset:0}
 @media(max-width:700px){.cov-bd{flex-direction:column}.cov-list{width:100%;max-height:40%;border-right:0;border-bottom:1px solid #ffffff70}.cov-pv{padding:10px}}
+
+/* perf + motion pass */
+.win.mining{animation:winMin .17s cubic-bezier(.4,0,1,1) forwards!important;pointer-events:none;transform-origin:center}
+@keyframes winMin{to{opacity:0;transform:translate(var(--mx,0),var(--my,300px)) scale(.25)}}
+.win:not(.hid){animation:winIn .18s cubic-bezier(.2,.8,.2,1)}
+.win.max{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#fff!important}
+.win.closing{animation:winOut .13s cubic-bezier(.4,0,1,1) forwards!important}
+.cov-list,.cov-body,.docwrap{contain:content}
+.cov-li{content-visibility:auto;contain-intrinsic-size:auto 52px}
