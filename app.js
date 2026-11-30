@@ -57,6 +57,7 @@
   document.body.addEventListener('click', e => { if (!e.target.closest('.ic,.win,.start,.tb')) document.querySelectorAll('.desk .ic.sel').forEach(x => x.classList.remove('sel')); });
   function act(b) { if (b.dataset.about) openAbout(); else openProject(projects.find(p => p.id === b.dataset.id)); closeStart(); }
 
+  const _l = {}; const lib = async (...n) => { for (const s of n) await (_l[s] = _l[s] || new Promise((ok, no) => { const e = document.createElement('script'); e.src = s; e.onload = ok; e.onerror = no; document.head.appendChild(e); })); };
   // ---------- windows ----------
   let z = 10, n = 0; const wins = {};
   function mk(key, title, tileHtml, dl) {
@@ -71,7 +72,7 @@
     wins[key] = o;
     w.addEventListener('mousedown', () => show(o));
     w.querySelector('.x').onclick = () => { delete wins[key]; tbDraw(); w.classList.add('closing'); setTimeout(() => w.remove(), 130); };
-    w.querySelector('.mn').onclick = () => { w.classList.add('hid'); o.min = true; tbDraw(); };
+    w.querySelector('.mn').onclick = () => minim(o);
     w.querySelector('.mx').onclick = () => w.classList.toggle('max');
     const hd = w.querySelector('.wh');
     hd.ondblclick = e => { if (!e.target.closest('button,a')) w.classList.toggle('max'); };
@@ -86,11 +87,12 @@
     };
     show(o); return o;
   }
-  function show(o) { o.el.classList.remove('hid'); o.min = false; o.el.style.zIndex = ++z; Object.values(wins).forEach(x => x.act = x === o); tbDraw(); }
+  function minim(o) { const w = o.el; o.min = true; const b = document.querySelector(`.tbi[data-k="${CSS.escape(o.key)}"]`), r = w.getBoundingClientRect(), t = b ? b.getBoundingClientRect() : { left: innerWidth / 2, top: innerHeight, width: 0 }; w.style.setProperty('--mx', (t.left + t.width / 2 - (r.left + r.width / 2)) + 'px'); w.style.setProperty('--my', (t.top - (r.top + r.height / 2)) + 'px'); w.classList.add('mining'); tbDraw(); setTimeout(() => { w.classList.remove('mining'); if (o.min) w.classList.add('hid'); }, 170); }
+  function show(o) { o.el.classList.remove('hid', 'mining'); o.min = false; o.el.style.zIndex = ++z; Object.values(wins).forEach(x => x.act = x === o); tbDraw(); }
   function tbDraw() {
     $('tbapps').innerHTML = Object.values(wins).map(o => `<button class="tbi app ${o.act && !o.min ? 'act' : ''}" data-k="${esc(o.key)}" title="${esc(o.title)}">${o.tile}</button>`).join('');
   }
-  $('tbapps').onclick = e => { const b = e.target.closest('.app'); if (!b) return; const o = wins[b.dataset.k]; if (o.act && !o.min) { o.el.classList.add('hid'); o.min = true; o.act = false; tbDraw(); } else show(o); };
+  $('tbapps').onclick = e => { const b = e.target.closest('.app'); if (!b) return; const o = wins[b.dataset.k]; if (o.act && !o.min) { minim(o); o.act = false; } else show(o); };
 
   function openAbout() {
     const o = mk('about', 'About Me', '<div class="tile" style="background:#0078d4">i</div>');
@@ -154,10 +156,10 @@
       else if (['png', 'jpg', 'jpeg', 'gif', 'webp', 'svg'].includes(e)) v.innerHTML = `<img class="pv" src="${u}" alt="${esc(f.name)}">`;
       else if (['mp4', 'webm', 'mov'].includes(e)) v.innerHTML = `<video src="${u}" controls></video>`;
       else if (['mp3', 'wav'].includes(e)) v.innerHTML = `<div class="msg"><audio src="${u}" controls></audio></div>`;
-      else if (e === 'docx') { const b = await buf(); if (!alive()) return; v.innerHTML = '<div class="docwrap"></div>'; await docx.renderAsync(b, v.firstChild, null, { inWrapper: true }); }
+      else if (e === 'docx') { const b = await buf(); if (!alive()) return; v.innerHTML = '<div class="docwrap"></div>'; await lib('jszip.min.js','docx-preview.min.js'); await docx.renderAsync(b, v.firstChild, null, { inWrapper: true }); }
       else if (['xlsx', 'xls', 'xlsm', 'csv'].includes(e)) {
         const b = await buf(); if (!alive()) return;
-        const wb = XLSX.read(b, { type: 'array' });
+        await lib('xlsx.full.min.js'); const wb = XLSX.read(b, { type: 'array' });
         const dr = s => { v.querySelector('.tbl').innerHTML = XLSX.utils.sheet_to_html(wb.Sheets[s]); v.querySelectorAll('.sheets .chip').forEach(c => c.classList.toggle('on', c.dataset.s === s)); };
         v.innerHTML = `<div class="sheets">${wb.SheetNames.map(s => `<button class="chip" data-s="${esc(s)}">${esc(s)}</button>`).join('')}</div><div class="tbl"></div>`;
         v.querySelector('.sheets').onclick = ev => { if (ev.target.dataset.s) dr(ev.target.dataset.s); };
@@ -166,8 +168,8 @@
         const b = await buf(); if (!alive()) return;
         v.innerHTML = '<div class="slides"></div>';
         const box = v.firstChild, w = Math.max(300, Math.min(960, v.clientWidth - 32));
-        await pptxPreview.init(box, { width: w, height: Math.round(w * 9 / 16) }).preview(b);
-      } else if (e === 'md') { const t = await txt(); if (!alive()) return; v.innerHTML = `<div class="pad">${marked.parse(t)}</div>`; }
+        await lib('jszip.min.js','pptx-preview.umd.js'); await pptxPreview.init(box, { width: w, height: Math.round(w * 9 / 16) }).preview(b);
+      } else if (e === 'md') { const t = await txt(); if (!alive()) return; await lib('marked.umd.js'); v.innerHTML = `<div class="pad">${marked.parse(t)}</div>`; }
       else if (e === 'txt' || CODE.has(e)) { const t = await txt(); if (!alive()) return; v.innerHTML = `<div class="pad"><pre>${esc(t)}</pre></div>`; }
       else v.innerHTML = `<div class="msg">No preview for .${esc(e)} files (${sz(f.size)}).</div>`;
     } catch (err) { if (alive()) v.innerHTML = `<div class="msg">Could not preview this file (${esc(err.message)}).</div>`; }
