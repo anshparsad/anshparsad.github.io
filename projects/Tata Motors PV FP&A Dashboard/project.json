@@ -1,0 +1,28 @@
+{
+ "title": "Tata Motors PV FP&A Dashboard",
+ "description": "FP&A analysis and standalone plan for Tata Motors Passenger Vehicles.",
+ "tags": [
+  "FP&A",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "Tata_Motors_PV_FPA.xlsx.html",
+   "cat": "Excel",
+   "size": 22438
+  },
+  "report.html": {
+   "name": "Tata_Motors_PV_FPA.docx.html",
+   "cat": "Word",
+   "size": 64739
+  },
+  "slides.html": {
+   "name": "Tata_Motors_PV_FPA_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 68393
+  }
+ }
+}
