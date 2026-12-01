@@ -1,0 +1,28 @@
+{
+ "title": "Alphabet Credit Risk Dashboard",
+ "description": "Interactive credit analytics for Alphabet Inc.: audited FY2022-FY2025 financials, debt structure, credit scorecard, stress scenarios and Sep 2026 interim panel (USD millions).",
+ "tags": [
+  "Credit Risk",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "Alphabet_Financial_Analysis_Credit_Risk.xlsx.html",
+   "cat": "Excel",
+   "size": 252731
+  },
+  "report.html": {
+   "name": "Alphabet_Financial_Analysis_Credit_Risk.docx.html",
+   "cat": "Word",
+   "size": 256766
+  },
+  "slides.html": {
+   "name": "Alphabet_Financial_Analysis_Credit_Risk_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 403912
+  }
+ }
+}
