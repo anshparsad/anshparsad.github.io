@@ -16,26 +16,28 @@
    {
     "name": "dashboard.html",
     "path": "Meta Financial Dashboard/dashboard.html",
-    "size": 207631,
-    "modified": "2026-12-01T07:25:50.154Z"
+    "size": 687829,
+    "modified": "2026-12-01T07:31:29.626Z"
    },
    {
-    "name": "report.html",
+    "name": "Meta_Quarterly_Results_Analysis.docx.html",
     "path": "Meta Financial Dashboard/report.html",
-    "size": 1592,
-    "modified": "2026-12-01T07:25:50.163Z"
+    "size": 238755,
+    "modified": "2026-12-01T07:31:29.636Z",
+    "cat": "Word"
    },
    {
-    "name": "slides.html",
+    "name": "Meta_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Meta Financial Dashboard/slides.html",
-    "size": 1907,
-    "modified": "2026-12-01T07:25:50.172Z"
+    "size": 158473,
+    "modified": "2026-12-01T07:31:29.645Z",
+    "cat": "PowerPoint"
    },
    {
     "name": "Meta_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Meta Financial Dashboard/workbook.html",
-    "size": 69720,
-    "modified": "2026-12-01T07:25:50.172Z",
+    "size": 110982,
+    "modified": "2026-12-01T07:31:29.646Z",
     "cat": "Excel"
    }
   ]
@@ -58,27 +60,27 @@
     "name": "dashboard.html",
     "path": "TCS Financial Dashboard/dashboard.html",
     "size": 665677,
-    "modified": "2026-12-01T07:25:50.198Z"
+    "modified": "2026-12-01T07:31:29.674Z"
    },
    {
     "name": "TCS_Financial_Analysis_FY21-FY26.docx.html",
     "path": "TCS Financial Dashboard/report.html",
     "size": 42054,
-    "modified": "2026-12-01T07:25:50.202Z",
+    "modified": "2026-12-01T07:31:29.678Z",
     "cat": "Word"
    },
    {
     "name": "TCS_Financial_Analysis_Presentation.pptx.html",
     "path": "TCS Financial Dashboard/slides.html",
     "size": 125658,
-    "modified": "2026-12-01T07:25:50.206Z",
+    "modified": "2026-12-01T07:31:29.683Z",
     "cat": "PowerPoint"
    },
    {
     "name": "TCS_Financial_Analysis_FY21-FY26.xlsx.html",
     "path": "TCS Financial Dashboard/workbook.html",
     "size": 509193,
-    "modified": "2026-12-01T07:25:50.206Z",
+    "modified": "2026-12-01T07:31:29.683Z",
     "cat": "Excel"
    }
   ]
@@ -101,27 +103,27 @@
     "name": "dashboard.html",
     "path": "Coca-Cola Earnings Dashboard/dashboard.html",
     "size": 688215,
-    "modified": "2026-12-01T07:25:50.133Z"
+    "modified": "2026-12-01T07:31:29.602Z"
    },
    {
     "name": "KO_Quarterly_Results_Analysis.docx.html",
     "path": "Coca-Cola Earnings Dashboard/report.html",
     "size": 250526,
-    "modified": "2026-12-01T07:25:50.142Z",
+    "modified": "2026-12-01T07:31:29.612Z",
     "cat": "Word"
    },
    {
     "name": "KO_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Coca-Cola Earnings Dashboard/slides.html",
     "size": 212574,
-    "modified": "2026-12-01T07:25:50.153Z",
+    "modified": "2026-12-01T07:31:29.623Z",
     "cat": "PowerPoint"
    },
    {
     "name": "KO_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Coca-Cola Earnings Dashboard/workbook.html",
     "size": 147886,
-    "modified": "2026-12-01T07:25:50.153Z",
+    "modified": "2026-12-01T07:31:29.623Z",
     "cat": "Excel"
    }
   ]
@@ -144,27 +146,27 @@
     "name": "dashboard.html",
     "path": "Netflix Earnings Dashboard/dashboard.html",
     "size": 683296,
-    "modified": "2026-12-01T07:25:50.174Z"
+    "modified": "2026-12-01T07:31:29.648Z"
    },
    {
     "name": "NFLX_Quarterly_Results_Analysis.docx.html",
     "path": "Netflix Earnings Dashboard/report.html",
     "size": 225736,
-    "modified": "2026-12-01T07:25:50.184Z",
+    "modified": "2026-12-01T07:31:29.659Z",
     "cat": "Word"
    },
    {
     "name": "NFLX_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Netflix Earnings Dashboard/slides.html",
     "size": 161020,
-    "modified": "2026-12-01T07:25:50.196Z",
+    "modified": "2026-12-01T07:31:29.670Z",
     "cat": "PowerPoint"
    },
    {
     "name": "NFLX_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Netflix Earnings Dashboard/workbook.html",
     "size": 113788,
-    "modified": "2026-12-01T07:25:50.196Z",
+    "modified": "2026-12-01T07:31:29.671Z",
     "cat": "Excel"
    }
   ]
