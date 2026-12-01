@@ -12,17 +12,17 @@
   "workbook.html": {
    "name": "TCS_Financial_Analysis_FY21-FY26.xlsx.html",
    "cat": "Excel",
-   "size": 509186
+   "size": 509193
   },
   "report.html": {
    "name": "TCS_Financial_Analysis_FY21-FY26.docx.html",
    "cat": "Word",
-   "size": 42050
+   "size": 42054
   },
   "slides.html": {
    "name": "TCS_Financial_Analysis_Presentation.pptx.html",
    "cat": "PowerPoint",
-   "size": 125639
+   "size": 125658
   }
  }
 }
