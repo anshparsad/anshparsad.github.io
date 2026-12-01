@@ -1,0 +1,28 @@
+{
+ "title": "NVIDIA DCF Valuation Dashboard",
+ "description": "DCF valuation of NVIDIA Corporation: forecast, WACC, sensitivity and illustrative fair value per share.",
+ "tags": [
+  "DCF Valuation",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "NVIDIA_DCF_Valuation.xlsx.html",
+   "cat": "Excel",
+   "size": 26935
+  },
+  "report.html": {
+   "name": "NVIDIA_DCF_Valuation.docx.html",
+   "cat": "Word",
+   "size": 98428
+  },
+  "slides.html": {
+   "name": "NVIDIA_DCF_Valuation_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 100815
+  }
+ }
+}
