@@ -12,17 +12,17 @@
   "workbook.html": {
    "name": "KO_Earnings_Forecasting_Quarterly_Results.xlsx.html",
    "cat": "Excel",
-   "size": 147886
+   "size": 147753
   },
   "report.html": {
    "name": "KO_Quarterly_Results_Analysis.docx.html",
    "cat": "Word",
-   "size": 368487
+   "size": 368495
   },
   "slides.html": {
    "name": "KO_Earnings_Forecasting_Presentation.pptx.html",
    "cat": "PowerPoint",
-   "size": 332277
+   "size": 332360
   }
  }
 }
