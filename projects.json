@@ -16,28 +16,28 @@
    {
     "name": "dashboard.html",
     "path": "Alphabet Credit Risk Dashboard/dashboard.html",
-    "size": 201772,
-    "modified": "2026-12-01T08:27:29.354Z"
+    "size": 188280,
+    "modified": "2026-12-01T08:30:29.788Z"
    },
    {
     "name": "Alphabet_Financial_Analysis_Credit_Risk.docx.html",
     "path": "Alphabet Credit Risk Dashboard/report.html",
     "size": 256766,
-    "modified": "2026-12-01T08:27:29.359Z",
+    "modified": "2026-12-01T08:30:29.796Z",
     "cat": "Word"
    },
    {
     "name": "Alphabet_Financial_Analysis_Credit_Risk_Presentation.pptx.html",
     "path": "Alphabet Credit Risk Dashboard/slides.html",
     "size": 403912,
-    "modified": "2026-12-01T08:27:29.364Z",
+    "modified": "2026-12-01T08:30:29.802Z",
     "cat": "PowerPoint"
    },
    {
     "name": "Alphabet_Financial_Analysis_Credit_Risk.xlsx.html",
     "path": "Alphabet Credit Risk Dashboard/workbook.html",
     "size": 252731,
-    "modified": "2026-12-01T08:27:29.364Z",
+    "modified": "2026-12-01T08:30:29.803Z",
     "cat": "Excel"
    }
   ]
@@ -60,27 +60,27 @@
     "name": "dashboard.html",
     "path": "Meta Financial Dashboard/dashboard.html",
     "size": 687829,
-    "modified": "2026-12-01T08:27:29.383Z"
+    "modified": "2026-12-01T08:30:29.831Z"
    },
    {
     "name": "Meta_Quarterly_Results_Analysis.docx.html",
     "path": "Meta Financial Dashboard/report.html",
     "size": 238755,
-    "modified": "2026-12-01T08:27:29.390Z",
+    "modified": "2026-12-01T08:30:29.840Z",
     "cat": "Word"
    },
    {
     "name": "Meta_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Meta Financial Dashboard/slides.html",
     "size": 158473,
-    "modified": "2026-12-01T08:27:29.397Z",
+    "modified": "2026-12-01T08:30:29.849Z",
     "cat": "PowerPoint"
    },
    {
     "name": "Meta_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Meta Financial Dashboard/workbook.html",
     "size": 110982,
-    "modified": "2026-12-01T08:27:29.397Z",
+    "modified": "2026-12-01T08:30:29.849Z",
     "cat": "Excel"
    }
   ]
@@ -103,27 +103,27 @@
     "name": "dashboard.html",
     "path": "TCS Financial Dashboard/dashboard.html",
     "size": 665677,
-    "modified": "2026-12-01T08:27:29.415Z"
+    "modified": "2026-12-01T08:30:29.877Z"
    },
    {
     "name": "TCS_Financial_Analysis_FY21-FY26.docx.html",
     "path": "TCS Financial Dashboard/report.html",
     "size": 42054,
-    "modified": "2026-12-01T08:27:29.418Z",
+    "modified": "2026-12-01T08:30:29.880Z",
     "cat": "Word"
    },
    {
     "name": "TCS_Financial_Analysis_Presentation.pptx.html",
     "path": "TCS Financial Dashboard/slides.html",
     "size": 125658,
-    "modified": "2026-12-01T08:27:29.421Z",
+    "modified": "2026-12-01T08:30:29.885Z",
     "cat": "PowerPoint"
    },
    {
     "name": "TCS_Financial_Analysis_FY21-FY26.xlsx.html",
     "path": "TCS Financial Dashboard/workbook.html",
     "size": 509193,
-    "modified": "2026-12-01T08:27:29.422Z",
+    "modified": "2026-12-01T08:30:29.885Z",
     "cat": "Excel"
    }
   ]
@@ -146,27 +146,27 @@
     "name": "dashboard.html",
     "path": "Coca-Cola Earnings Dashboard/dashboard.html",
     "size": 688215,
-    "modified": "2026-12-01T08:27:29.368Z"
+    "modified": "2026-12-01T08:30:29.808Z"
    },
    {
     "name": "KO_Quarterly_Results_Analysis.docx.html",
     "path": "Coca-Cola Earnings Dashboard/report.html",
     "size": 250526,
-    "modified": "2026-12-01T08:27:29.375Z",
+    "modified": "2026-12-01T08:30:29.817Z",
     "cat": "Word"
    },
    {
     "name": "KO_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Coca-Cola Earnings Dashboard/slides.html",
     "size": 212574,
-    "modified": "2026-12-01T08:27:29.383Z",
+    "modified": "2026-12-01T08:30:29.828Z",
     "cat": "PowerPoint"
    },
    {
     "name": "KO_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Coca-Cola Earnings Dashboard/workbook.html",
     "size": 147886,
-    "modified": "2026-12-01T08:27:29.383Z",
+    "modified": "2026-12-01T08:30:29.828Z",
     "cat": "Excel"
    }
   ]
@@ -189,27 +189,27 @@
     "name": "dashboard.html",
     "path": "Netflix Earnings Dashboard/dashboard.html",
     "size": 683296,
-    "modified": "2026-12-01T08:27:29.399Z"
+    "modified": "2026-12-01T08:30:29.852Z"
    },
    {
     "name": "NFLX_Quarterly_Results_Analysis.docx.html",
     "path": "Netflix Earnings Dashboard/report.html",
     "size": 225736,
-    "modified": "2026-12-01T08:27:29.406Z",
+    "modified": "2026-12-01T08:30:29.862Z",
     "cat": "Word"
    },
    {
     "name": "NFLX_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Netflix Earnings Dashboard/slides.html",
     "size": 161020,
-    "modified": "2026-12-01T08:27:29.415Z",
+    "modified": "2026-12-01T08:30:29.873Z",
     "cat": "PowerPoint"
    },
    {
     "name": "NFLX_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Netflix Earnings Dashboard/workbook.html",
     "size": 113788,
-    "modified": "2026-12-01T08:27:29.415Z",
+    "modified": "2026-12-01T08:30:29.873Z",
     "cat": "Excel"
    }
   ]
