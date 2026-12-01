@@ -1,0 +1,28 @@
+{
+ "title": "Samsung Equity Research Dashboard",
+ "description": "Equity research on Samsung Electronics: K-IFRS consolidated FY2023-25, Q3/9M 2026 reviewed, FY2026-30 illustration, DX/DS/SDC/Harman segments, SOTP and relative valuation.",
+ "tags": [
+  "Equity Research",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "Samsung_Equity_Research.xlsx.html",
+   "cat": "Excel",
+   "size": 27312
+  },
+  "report.html": {
+   "name": "Samsung_Equity_Research.docx.html",
+   "cat": "Word",
+   "size": 75639
+  },
+  "slides.html": {
+   "name": "Samsung_Equity_Research_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 77320
+  }
+ }
+}
