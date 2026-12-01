@@ -1,0 +1,28 @@
+{
+ "title": "SpaceX Credit Risk Dashboard",
+ "description": "Interactive credit analytics for SpaceX: audited FY2022-FY2025 financials, debt structure, credit scorecard, stress scenarios and Sep 2026 interim panel (USD millions).",
+ "tags": [
+  "Credit Risk",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "SpaceX_Financial_Analysis_Credit_Risk.xlsx.html",
+   "cat": "Excel",
+   "size": 275765
+  },
+  "report.html": {
+   "name": "SpaceX_Financial_Analysis_Credit_Risk.docx.html",
+   "cat": "Word",
+   "size": 277568
+  },
+  "slides.html": {
+   "name": "SpaceX_Financial_Analysis_Credit_Risk_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 253988
+  }
+ }
+}
