@@ -6,5 +6,13 @@
   "Financial Analysis",
   "Dashboard"
  ],
- "main": "dashboard.html"
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "Meta_Earnings_Forecasting_Quarterly_Results.xlsx.html",
+   "cat": "Excel",
+   "size": 69720
+  }
+ }
 }
