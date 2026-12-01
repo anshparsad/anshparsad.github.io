@@ -1,0 +1,28 @@
+{
+ "title": "Amazon LBO Dashboard",
+ "description": "Leveraged buyout analysis of Amazon.com, Inc. (Model II): entry structure, debt schedule, forecast, exit returns and sensitivities.",
+ "tags": [
+  "LBO",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "Amazon_LBO_Model_II.xlsx.html",
+   "cat": "Excel",
+   "size": 23654
+  },
+  "report.html": {
+   "name": "Amazon_LBO_Model_II.docx.html",
+   "cat": "Word",
+   "size": 85022
+  },
+  "slides.html": {
+   "name": "Amazon_LBO_Model_II_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 91227
+  }
+ }
+}
