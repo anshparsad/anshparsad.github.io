@@ -1,0 +1,28 @@
+{
+ "title": "Tesla FP&A Dashboard",
+ "description": "FP&A analysis and consolidated plan for Tesla, Inc.",
+ "tags": [
+  "FP&A",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "Tesla_FPA.xlsx.html",
+   "cat": "Excel",
+   "size": 25540
+  },
+  "report.html": {
+   "name": "Tesla_FPA.docx.html",
+   "cat": "Word",
+   "size": 101132
+  },
+  "slides.html": {
+   "name": "Tesla_FPA_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 104024
+  }
+ }
+}
