@@ -1,0 +1,28 @@
+{
+ "title": "HDFC Bank Equity Valuation Dashboard",
+ "description": "Equity valuation of HDFC Bank: financials, forecast and illustrative valuation.",
+ "tags": [
+  "Equity Valuation",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "HDFC_Bank_Equity_Valuation.xlsx.html",
+   "cat": "Excel",
+   "size": 27453
+  },
+  "report.html": {
+   "name": "HDFC_Bank_Equity_Valuation.docx.html",
+   "cat": "Word",
+   "size": 79119
+  },
+  "slides.html": {
+   "name": "HDFC_Bank_Equity_Valuation_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 84001
+  }
+ }
+}
