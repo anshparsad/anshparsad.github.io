@@ -12,17 +12,17 @@
   "workbook.html": {
    "name": "NFLX_Earnings_Forecasting_Quarterly_Results.xlsx.html",
    "cat": "Excel",
-   "size": 113788
+   "size": 113619
   },
   "report.html": {
    "name": "NFLX_Quarterly_Results_Analysis.docx.html",
    "cat": "Word",
-   "size": 248542
+   "size": 248545
   },
   "slides.html": {
    "name": "NFLX_Earnings_Forecasting_Presentation.pptx.html",
    "cat": "PowerPoint",
-   "size": 187727
+   "size": 187684
   }
  }
 }
