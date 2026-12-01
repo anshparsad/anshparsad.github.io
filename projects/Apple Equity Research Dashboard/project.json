@@ -1,0 +1,28 @@
+{
+ "title": "Apple Equity Research Dashboard",
+ "description": "Equity research on Apple Inc.: category and geography breakdown, forecast and illustrative valuation.",
+ "tags": [
+  "Equity Research",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "Apple_Equity_Research.xlsx.html",
+   "cat": "Excel",
+   "size": 25005
+  },
+  "report.html": {
+   "name": "Apple_Equity_Research.docx.html",
+   "cat": "Word",
+   "size": 54774
+  },
+  "slides.html": {
+   "name": "Apple_Equity_Research_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 58364
+  }
+ }
+}
