@@ -6,5 +6,23 @@
   "Financial Analysis",
   "Dashboard"
  ],
- "main": "dashboard.html"
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "TCS_Financial_Analysis_FY21-FY26.xlsx.html",
+   "cat": "Excel",
+   "size": 509186
+  },
+  "report.html": {
+   "name": "TCS_Financial_Analysis_FY21-FY26.docx.html",
+   "cat": "Word",
+   "size": 42050
+  },
+  "slides.html": {
+   "name": "TCS_Financial_Analysis_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 125639
+  }
+ }
 }
