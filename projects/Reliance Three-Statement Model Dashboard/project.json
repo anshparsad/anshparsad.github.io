@@ -1,0 +1,28 @@
+{
+ "title": "Reliance Three-Statement Model Dashboard",
+ "description": "Reliance three-statement financial model: income statement, balance sheet and cash flow with forecast.",
+ "tags": [
+  "Three-Statement Model",
+  "Financial Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "Reliance_Three_Statement_Model.xlsx.html",
+   "cat": "Excel",
+   "size": 21831
+  },
+  "report.html": {
+   "name": "Reliance_Three_Statement_Model.docx.html",
+   "cat": "Word",
+   "size": 129173
+  },
+  "slides.html": {
+   "name": "Reliance_Three_Statement_Model_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 131577
+  }
+ }
+}
