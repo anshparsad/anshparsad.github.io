@@ -17,7 +17,7 @@
     "name": "dashboard.html",
     "path": "Meta Financial Dashboard/dashboard.html",
     "size": 207631,
-    "modified": "2026-12-01T06:43:10.667Z"
+    "modified": "2026-12-01T06:45:16.338Z"
    }
   ]
  },
@@ -38,8 +38,8 @@
    {
     "name": "dashboard.html",
     "path": "TCS Financial Dashboard/dashboard.html",
-    "size": 650377,
-    "modified": "2026-12-01T06:43:10.688Z"
+    "size": 665682,
+    "modified": "2026-12-01T06:45:16.363Z"
    }
   ]
  },
@@ -61,27 +61,27 @@
     "name": "dashboard.html",
     "path": "Coca-Cola Earnings Dashboard/dashboard.html",
     "size": 688215,
-    "modified": "2026-12-01T06:43:10.648Z"
+    "modified": "2026-12-01T06:45:16.316Z"
    },
    {
     "name": "KO_Quarterly_Results_Analysis.docx.html",
     "path": "Coca-Cola Earnings Dashboard/report.html",
     "size": 250526,
-    "modified": "2026-12-01T06:43:10.657Z",
+    "modified": "2026-12-01T06:45:16.326Z",
     "cat": "Word"
    },
    {
     "name": "KO_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Coca-Cola Earnings Dashboard/slides.html",
-    "size": 212552,
-    "modified": "2026-12-01T06:43:10.666Z",
+    "size": 212574,
+    "modified": "2026-12-01T06:45:16.337Z",
     "cat": "PowerPoint"
    },
    {
     "name": "KO_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Coca-Cola Earnings Dashboard/workbook.html",
     "size": 147886,
-    "modified": "2026-12-01T06:43:10.667Z",
+    "modified": "2026-12-01T06:45:16.337Z",
     "cat": "Excel"
    }
   ]
@@ -104,27 +104,27 @@
     "name": "dashboard.html",
     "path": "Netflix Earnings Dashboard/dashboard.html",
     "size": 683296,
-    "modified": "2026-12-01T06:43:10.670Z"
+    "modified": "2026-12-01T06:45:16.340Z"
    },
    {
     "name": "NFLX_Quarterly_Results_Analysis.docx.html",
     "path": "Netflix Earnings Dashboard/report.html",
     "size": 225736,
-    "modified": "2026-12-01T06:43:10.678Z",
+    "modified": "2026-12-01T06:45:16.351Z",
     "cat": "Word"
    },
    {
     "name": "NFLX_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Netflix Earnings Dashboard/slides.html",
     "size": 160993,
-    "modified": "2026-12-01T06:43:10.686Z",
+    "modified": "2026-12-01T06:45:16.362Z",
     "cat": "PowerPoint"
    },
    {
     "name": "NFLX_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Netflix Earnings Dashboard/workbook.html",
     "size": 113788,
-    "modified": "2026-12-01T06:43:10.686Z",
+    "modified": "2026-12-01T06:45:16.362Z",
     "cat": "Excel"
    }
   ]
