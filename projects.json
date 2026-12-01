@@ -1,7 +1,7 @@
 [
  {
   "id": "Alphabet Credit Risk Dashboard",
-  "logoFile": "",
+  "logoFile": "Alphabet Credit Risk Dashboard/logo.svg",
   "logo": "",
   "title": "Alphabet Credit Risk Dashboard",
   "main": "Alphabet Credit Risk Dashboard/dashboard.html",
@@ -17,34 +17,34 @@
     "name": "dashboard.html",
     "path": "Alphabet Credit Risk Dashboard/dashboard.html",
     "size": 189089,
-    "modified": "2026-12-01T10:05:39.754Z"
+    "modified": "2026-12-01T10:18:46.613Z"
    },
    {
     "name": "Alphabet_Financial_Analysis_Credit_Risk.docx.html",
     "path": "Alphabet Credit Risk Dashboard/report.html",
     "size": 287733,
-    "modified": "2026-12-01T10:05:39.761Z",
+    "modified": "2026-12-01T10:18:46.620Z",
     "cat": "Word"
    },
    {
     "name": "Alphabet_Financial_Analysis_Credit_Risk_Presentation.pptx.html",
     "path": "Alphabet Credit Risk Dashboard/slides.html",
     "size": 436158,
-    "modified": "2026-12-01T10:05:39.767Z",
+    "modified": "2026-12-01T10:18:46.626Z",
     "cat": "PowerPoint"
    },
    {
     "name": "Alphabet_Financial_Analysis_Credit_Risk.xlsx.html",
     "path": "Alphabet Credit Risk Dashboard/workbook.html",
     "size": 252731,
-    "modified": "2026-12-01T10:05:39.768Z",
+    "modified": "2026-12-01T10:18:46.627Z",
     "cat": "Excel"
    }
   ]
  },
  {
   "id": "Amazon LBO Dashboard",
-  "logoFile": "",
+  "logoFile": "Amazon LBO Dashboard/logo.svg",
   "logo": "",
   "title": "Amazon LBO Dashboard",
   "main": "Amazon LBO Dashboard/dashboard.html",
@@ -60,34 +60,34 @@
     "name": "dashboard.html",
     "path": "Amazon LBO Dashboard/dashboard.html",
     "size": 222477,
-    "modified": "2026-12-01T10:05:39.768Z"
+    "modified": "2026-12-01T10:18:46.627Z"
    },
    {
     "name": "Amazon_LBO_Model_II.docx.html",
     "path": "Amazon LBO Dashboard/report.html",
     "size": 85022,
-    "modified": "2026-12-01T10:05:39.772Z",
+    "modified": "2026-12-01T10:18:46.631Z",
     "cat": "Word"
    },
    {
     "name": "Amazon_LBO_Model_II_Presentation.pptx.html",
     "path": "Amazon LBO Dashboard/slides.html",
     "size": 91227,
-    "modified": "2026-12-01T10:05:39.776Z",
+    "modified": "2026-12-01T10:18:46.635Z",
     "cat": "PowerPoint"
    },
    {
     "name": "Amazon_LBO_Model_II.xlsx.html",
     "path": "Amazon LBO Dashboard/workbook.html",
     "size": 23654,
-    "modified": "2026-12-01T10:05:39.776Z",
+    "modified": "2026-12-01T10:18:46.635Z",
     "cat": "Excel"
    }
   ]
  },
  {
   "id": "MRF LBO Dashboard",
-  "logoFile": "",
+  "logoFile": "MRF LBO Dashboard/logo.svg",
   "logo": "",
   "title": "MRF LBO Dashboard",
   "main": "MRF LBO Dashboard/dashboard.html",
@@ -103,27 +103,27 @@
     "name": "dashboard.html",
     "path": "MRF LBO Dashboard/dashboard.html",
     "size": 192504,
-    "modified": "2026-12-01T10:05:39.796Z"
+    "modified": "2026-12-01T10:18:46.655Z"
    },
    {
     "name": "MRF_LBO_Analysis.docx.html",
     "path": "MRF LBO Dashboard/report.html",
     "size": 58094,
-    "modified": "2026-12-01T10:05:39.799Z",
+    "modified": "2026-12-01T10:18:46.658Z",
     "cat": "Word"
    },
    {
     "name": "MRF_LBO_Analysis_Presentation.pptx.html",
     "path": "MRF LBO Dashboard/slides.html",
     "size": 68170,
-    "modified": "2026-12-01T10:05:39.804Z",
+    "modified": "2026-12-01T10:18:46.662Z",
     "cat": "PowerPoint"
    },
    {
     "name": "MRF_LBO_Model.xlsx.html",
     "path": "MRF LBO Dashboard/workbook.html",
     "size": 25541,
-    "modified": "2026-12-01T10:05:39.804Z",
+    "modified": "2026-12-01T10:18:46.663Z",
     "cat": "Excel"
    }
   ]
@@ -146,41 +146,41 @@
     "name": "dashboard.html",
     "path": "Meta Financial Dashboard/dashboard.html",
     "size": 687824,
-    "modified": "2026-12-01T10:05:39.806Z"
+    "modified": "2026-12-01T10:18:46.665Z"
    },
    {
     "name": "Meta_Financial_Analysis_FY20-FY25.docx.html",
     "path": "Meta Financial Dashboard/report-annual.html",
     "size": 109438,
-    "modified": "2026-12-01T10:05:39.814Z",
+    "modified": "2026-12-01T10:18:46.673Z",
     "cat": "Word"
    },
    {
     "name": "Meta_Quarterly_Results_Analysis.docx.html",
     "path": "Meta Financial Dashboard/report.html",
     "size": 305310,
-    "modified": "2026-12-01T10:05:39.814Z",
+    "modified": "2026-12-01T10:18:46.673Z",
     "cat": "Word"
    },
    {
     "name": "Meta_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Meta Financial Dashboard/slides.html",
     "size": 228339,
-    "modified": "2026-12-01T10:05:39.825Z",
+    "modified": "2026-12-01T10:18:46.684Z",
     "cat": "PowerPoint"
    },
    {
     "name": "Meta_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Meta Financial Dashboard/workbook.html",
     "size": 110982,
-    "modified": "2026-12-01T10:05:39.826Z",
+    "modified": "2026-12-01T10:18:46.684Z",
     "cat": "Excel"
    }
   ]
  },
  {
   "id": "SpaceX Credit Risk Dashboard",
-  "logoFile": "",
+  "logoFile": "SpaceX Credit Risk Dashboard/logo.svg",
   "logo": "",
   "title": "SpaceX Credit Risk Dashboard",
   "main": "SpaceX Credit Risk Dashboard/dashboard.html",
@@ -196,27 +196,27 @@
     "name": "dashboard.html",
     "path": "SpaceX Credit Risk Dashboard/dashboard.html",
     "size": 191595,
-    "modified": "2026-12-01T10:05:39.844Z"
+    "modified": "2026-12-01T10:18:46.703Z"
    },
    {
     "name": "SpaceX_Financial_Analysis_Credit_Risk.docx.html",
     "path": "SpaceX Credit Risk Dashboard/report.html",
     "size": 277578,
-    "modified": "2026-12-01T10:05:39.852Z",
+    "modified": "2026-12-01T10:18:46.711Z",
     "cat": "Word"
    },
    {
     "name": "SpaceX_Financial_Analysis_Credit_Risk_Presentation.pptx.html",
     "path": "SpaceX Credit Risk Dashboard/slides.html",
     "size": 253988,
-    "modified": "2026-12-01T10:05:39.858Z",
+    "modified": "2026-12-01T10:18:46.716Z",
     "cat": "PowerPoint"
    },
    {
     "name": "SpaceX_Financial_Analysis_Credit_Risk.xlsx.html",
     "path": "SpaceX Credit Risk Dashboard/workbook.html",
     "size": 275765,
-    "modified": "2026-12-01T10:05:39.858Z",
+    "modified": "2026-12-01T10:18:46.717Z",
     "cat": "Excel"
    }
   ]
@@ -239,27 +239,27 @@
     "name": "dashboard.html",
     "path": "TCS Financial Dashboard/dashboard.html",
     "size": 665677,
-    "modified": "2026-12-01T10:05:39.861Z"
+    "modified": "2026-12-01T10:18:46.720Z"
    },
    {
     "name": "TCS_Financial_Analysis_FY21-FY26.docx.html",
     "path": "TCS Financial Dashboard/report.html",
     "size": 95184,
-    "modified": "2026-12-01T10:05:39.864Z",
+    "modified": "2026-12-01T10:18:46.723Z",
     "cat": "Word"
    },
    {
     "name": "TCS_Financial_Analysis_Presentation.pptx.html",
     "path": "TCS Financial Dashboard/slides.html",
     "size": 179379,
-    "modified": "2026-12-01T10:05:39.869Z",
+    "modified": "2026-12-01T10:18:46.728Z",
     "cat": "PowerPoint"
    },
    {
     "name": "TCS_Financial_Analysis_FY21-FY26.xlsx.html",
     "path": "TCS Financial Dashboard/workbook.html",
     "size": 509193,
-    "modified": "2026-12-01T10:05:39.869Z",
+    "modified": "2026-12-01T10:18:46.728Z",
     "cat": "Excel"
    }
   ]
@@ -282,27 +282,27 @@
     "name": "dashboard.html",
     "path": "Tata Motors PV FP&A Dashboard/dashboard.html",
     "size": 215238,
-    "modified": "2026-12-01T10:05:39.870Z"
+    "modified": "2026-12-01T10:18:46.729Z"
    },
    {
     "name": "Tata_Motors_PV_FPA.docx.html",
     "path": "Tata Motors PV FP&A Dashboard/report.html",
     "size": 64739,
-    "modified": "2026-12-01T10:05:39.873Z",
+    "modified": "2026-12-01T10:18:46.732Z",
     "cat": "Word"
    },
    {
     "name": "Tata_Motors_PV_FPA_Presentation.pptx.html",
     "path": "Tata Motors PV FP&A Dashboard/slides.html",
     "size": 68393,
-    "modified": "2026-12-01T10:05:39.876Z",
+    "modified": "2026-12-01T10:18:46.735Z",
     "cat": "PowerPoint"
    },
    {
     "name": "Tata_Motors_PV_FPA.xlsx.html",
     "path": "Tata Motors PV FP&A Dashboard/workbook.html",
     "size": 22438,
-    "modified": "2026-12-01T10:05:39.876Z",
+    "modified": "2026-12-01T10:18:46.735Z",
     "cat": "Excel"
    }
   ]
@@ -325,27 +325,27 @@
     "name": "dashboard.html",
     "path": "Tesla FP&A Dashboard/dashboard.html",
     "size": 258098,
-    "modified": "2026-12-01T10:05:39.877Z"
+    "modified": "2026-12-01T10:18:46.736Z"
    },
    {
     "name": "Tesla_FPA.docx.html",
     "path": "Tesla FP&A Dashboard/report.html",
     "size": 101132,
-    "modified": "2026-12-01T10:05:39.881Z",
+    "modified": "2026-12-01T10:18:46.739Z",
     "cat": "Word"
    },
    {
     "name": "Tesla_FPA_Presentation.pptx.html",
     "path": "Tesla FP&A Dashboard/slides.html",
     "size": 104024,
-    "modified": "2026-12-01T10:05:39.884Z",
+    "modified": "2026-12-01T10:18:46.743Z",
     "cat": "PowerPoint"
    },
    {
     "name": "Tesla_FPA.xlsx.html",
     "path": "Tesla FP&A Dashboard/workbook.html",
     "size": 25540,
-    "modified": "2026-12-01T10:05:39.884Z",
+    "modified": "2026-12-01T10:18:46.743Z",
     "cat": "Excel"
    }
   ]
@@ -368,27 +368,27 @@
     "name": "dashboard.html",
     "path": "Coca-Cola Earnings Dashboard/dashboard.html",
     "size": 688216,
-    "modified": "2026-12-01T10:05:39.780Z"
+    "modified": "2026-12-01T10:18:46.639Z"
    },
    {
     "name": "KO_Quarterly_Results_Analysis.docx.html",
     "path": "Coca-Cola Earnings Dashboard/report.html",
     "size": 368487,
-    "modified": "2026-12-01T10:05:39.788Z",
+    "modified": "2026-12-01T10:18:46.647Z",
     "cat": "Word"
    },
    {
     "name": "KO_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Coca-Cola Earnings Dashboard/slides.html",
     "size": 332277,
-    "modified": "2026-12-01T10:05:39.796Z",
+    "modified": "2026-12-01T10:18:46.655Z",
     "cat": "PowerPoint"
    },
    {
     "name": "KO_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Coca-Cola Earnings Dashboard/workbook.html",
     "size": 147886,
-    "modified": "2026-12-01T10:05:39.796Z",
+    "modified": "2026-12-01T10:18:46.655Z",
     "cat": "Excel"
    }
   ]
@@ -411,27 +411,27 @@
     "name": "dashboard.html",
     "path": "Netflix Earnings Dashboard/dashboard.html",
     "size": 683296,
-    "modified": "2026-12-01T10:05:39.828Z"
+    "modified": "2026-12-01T10:18:46.687Z"
    },
    {
     "name": "NFLX_Quarterly_Results_Analysis.docx.html",
     "path": "Netflix Earnings Dashboard/report.html",
     "size": 248542,
-    "modified": "2026-12-01T10:05:39.835Z",
+    "modified": "2026-12-01T10:18:46.694Z",
     "cat": "Word"
    },
    {
     "name": "NFLX_Earnings_Forecasting_Presentation.pptx.html",
     "path": "Netflix Earnings Dashboard/slides.html",
     "size": 187727,
-    "modified": "2026-12-01T10:05:39.844Z",
+    "modified": "2026-12-01T10:18:46.702Z",
     "cat": "PowerPoint"
    },
    {
     "name": "NFLX_Earnings_Forecasting_Quarterly_Results.xlsx.html",
     "path": "Netflix Earnings Dashboard/workbook.html",
     "size": 113788,
-    "modified": "2026-12-01T10:05:39.844Z",
+    "modified": "2026-12-01T10:18:46.703Z",
     "cat": "Excel"
    }
   ]
