@@ -1,0 +1,28 @@
+{
+ "title": "AMD Equity Research Dashboard",
+ "description": "AMD equity research and comparable company analysis: FY2021-FY2025 10-Ks and FY2026 10-Qs, USD millions.",
+ "tags": [
+  "Equity Research",
+  "Comparable Company Analysis",
+  "Dashboard"
+ ],
+ "main": "dashboard.html",
+ "date": "2026-12-01",
+ "fileMeta": {
+  "workbook.html": {
+   "name": "AMD_Equity_Research.xlsx.html",
+   "cat": "Excel",
+   "size": 18099
+  },
+  "report.html": {
+   "name": "AMD_Equity_Research.docx.html",
+   "cat": "Word",
+   "size": 59834
+  },
+  "slides.html": {
+   "name": "AMD_Equity_Research_Presentation.pptx.html",
+   "cat": "PowerPoint",
+   "size": 62225
+  }
+ }
+}
