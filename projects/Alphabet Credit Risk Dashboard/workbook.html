@@ -30,7 +30,8 @@ const tabs=document.getElementById('tabs'),body=document.getElementById('body');
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const PAL=['#4f81bd','#c0504d','#9bbb59','#8064a2','#4bacc6','#f79646','#2c4d75','#772c2a'];
 const scol=(s,i)=>s.color&&s.color!=='none'?s.color:PAL[i%PAL.length];
-function fmt(v){const a=Math.abs(v);if(a>=1e9)return (v/1e9).toFixed(1).replace(/\.0$/,'')+'B';if(a>=1e6)return (v/1e6).toFixed(1).replace(/\.0$/,'')+'M';if(a>=1e3)return (v/1e3).toFixed(1).replace(/\.0$/,'')+'K';if(a===0)return '0';if(a<1)return v.toFixed(2);return Math.abs(v-Math.round(v))<0.005?String(Math.round(v)):v.toFixed(2);}
+function trim(x){return parseFloat(x.toFixed(2)).toLocaleString('en-US',{maximumFractionDigits:2});}
+function fmt(v){const a=Math.abs(v);if(a>=1e9)return trim(v/1e9)+'B';if(a>=1e6)return trim(v/1e6)+'M';if(a>=1e3)return trim(v/1e3)+'K';return trim(v);}
 function niceTicks(lo,hi,n){if(lo>0)lo=0;if(hi<0)hi=0;const span=hi-lo||1;const step=Math.pow(10,Math.floor(Math.log10(span/n)));const m=span/n/step;const f=m>=5?10:m>=2?5:m>=1?2:1;const st=step*f;const t=[];for(let v=Math.ceil(lo/st)*st;v<=hi+1e-12;v+=st)t.push(Math.abs(v)<st/1e6?0:v);return{ticks:t,lo:Math.min(lo,t[0]),hi:Math.max(hi,t[t.length-1])};}
 function legend(items){return '<div class="chart-legend">'+items.map(it=>'<span><i style="background:'+it.c+'"></i>'+esc(it.t)+'</span>').join('')+'</div>';}
 function barChart(ch){
@@ -132,7 +133,7 @@ function lineChart(ch){
 }
 function pieChart(ch,doughnut){
  const W=620,H=300,cx=150,cy=150,R=110,ri=doughnut?R*(ch.hole||50)/100:0;
- const startAng=((ch.ang||0))*Math.PI/180;
+ const startAng=((ch.ang||0)-90)*Math.PI/180;
  const ser=ch.series;
  const rings=ser.length;
  const thick=doughnut?(R-ri)/rings:0;
