@@ -219,7 +219,7 @@ cards(document.getElementById('mdl'), MODEL, 'model');
 
 // lazy decode of the base64 previews
 async function load(img){
-  if (img.dataset.done) return;
+  if (img.dataset.done === '1') return;
   img.dataset.done = '1';
   const f = img.dataset.src;
   try {
@@ -228,16 +228,30 @@ async function load(img){
       if (!r.ok) throw new Error(r.status);
       cache[f] = 'data:image/jpeg;base64,' + (await r.text()).trim();
     }
+    img.onload = () => img.classList.add('on');
     img.src = cache[f];
-    img.addEventListener('load', () => img.classList.add('on'), {once:true});
+    if (img.complete) img.classList.add('on');
   } catch (e) {
     img.dataset.done = '';
   }
 }
+const thumbs = [...document.querySelectorAll('.card img')];
 const io = new IntersectionObserver(es => {
   es.forEach(e => { if (e.isIntersecting) { load(e.target); io.unobserve(e.target); } });
-}, {rootMargin:'500px'});
-document.querySelectorAll('.card img').forEach(img => io.observe(img));
+}, {rootMargin:'600px'});
+thumbs.forEach(img => io.observe(img));
+function pump(){
+  for (const img of thumbs) {
+    if (img.dataset.done === '1') continue;
+    const r = img.getBoundingClientRect();
+    if (r.top < innerHeight + 800 && r.bottom > -500) load(img);
+  }
+}
+let ticks = 0;
+const pumpTimer = setInterval(() => { pump(); if (++ticks > 14) clearInterval(pumpTimer); }, 600);
+addEventListener('scroll', pump, {passive:true});
+addEventListener('resize', pump);
+pump();
 
 // viewer
 const lb = document.getElementById('lb'), lbI = document.getElementById('lbI'),
