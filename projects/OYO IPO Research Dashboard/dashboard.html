@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Oravel Stays (OYO): IPO research and financial model</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#14264d; --ink2:#33456b; --muted:#5d6c8f; --line:#ffffffcc;
+  --acc:#2563eb; --oyo:#ee2e24;
+  --glass:linear-gradient(160deg,#ffffffc4,#eaf1fbb4);
+  --bd:1px solid #ffffffd0;
+  --sh:0 10px 30px #1e3a8a1f, inset 0 1px 0 #fff;
+}
+html{-webkit-text-size-adjust:100%}
+body{
+  font:13px/1.5 'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;
+  color:var(--ink); background:#eef3fb; min-height:100vh; overflow-x:hidden;
+  padding:22px 26px 40px; -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(52% 44% at 8% 0%,#ffffff 0%,#ffffff00 62%),
+    radial-gradient(46% 40% at 96% 6%,#dbe9ff 0%,#dbe9ff00 66%),
+    radial-gradient(60% 50% at 78% 96%,#ffe9e6 0%,#ffe9e600 62%),
+    linear-gradient(170deg,#f7faff,#e9f0fa 55%,#f4f7fd);
+}
+.wrap{max-width:1180px;margin:0 auto}
+
+/* header */
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.mark{
+  width:46px;height:46px;border-radius:13px;background:#fff;display:grid;place-items:center;flex:none;
+  box-shadow:0 6px 18px #1e3a8a26, inset 0 0 0 1px #e6edf8;
+}
+.mark svg{width:26px;height:26px;fill:var(--oyo)}
+.top h1{font-size:19px;font-weight:700;letter-spacing:-.2px}
+.top p{font-size:12px;color:var(--muted);margin-top:1px}
+.pill{
+  margin-left:auto;font-size:11.5px;font-weight:600;letter-spacing:.01em;
+  padding:7px 13px;border-radius:99px;color:#8a3410;
+  background:linear-gradient(160deg,#fff3e6cc,#ffe4c8b0);border:1px solid #ffd9b8;
+  box-shadow:inset 0 1px 0 #fff, 0 6px 16px #c2410c14; white-space:nowrap;
+}
+
+/* glass */
+.glass{background:var(--glass);border:var(--bd);border-radius:16px;box-shadow:var(--sh);
+  backdrop-filter:blur(14px) saturate(1.45);-webkit-backdrop-filter:blur(14px) saturate(1.45)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:#fff}}
+
+.lead{padding:14px 18px;font-size:13px;color:var(--ink2);max-width:900px}
+.lead b{font-weight:600;color:var(--ink)}
+
+/* key figures */
+.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 26px}
+.fig{padding:13px 15px;border-radius:15px}
+.fig .k{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.fig b{display:block;font-size:21px;font-weight:700;letter-spacing:-.3px;margin:5px 0 3px;font-variant-numeric:tabular-nums}
+.fig small{display:block;font-size:11px;color:var(--muted);line-height:1.35}
+.fig.hot b{color:#b42318}
+
+/* sections */
+.block{margin-bottom:26px}
+.bhead{display:flex;align-items:baseline;gap:10px;margin-bottom:3px}
+.bhead h2{font-size:14px;font-weight:700;letter-spacing:.01em}
+.meta{font-size:11px;color:var(--muted);font-weight:600;background:#ffffff9c;border:1px solid #ffffffcc;
+  padding:2px 9px;border-radius:99px}
+.desc{font-size:12px;color:var(--muted);margin-bottom:12px;max-width:760px}
+
+.grid{display:grid;gap:12px;align-items:start}
+.rpt{grid-template-columns:repeat(4,1fr)}
+.mdl{columns:3;column-gap:12px}
+.mdl .card{width:100%;display:block;margin:0 0 12px;break-inside:avoid}
+
+.card{
+  font:inherit;color:inherit;text-align:left;cursor:pointer;padding:7px;border-radius:14px;
+  background:var(--glass);border:var(--bd);box-shadow:var(--sh);
+  backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);
+  transition:transform .16s ease, box-shadow .16s ease;
+}
+.card:hover{transform:translateY(-2px);box-shadow:0 16px 34px #1e3a8a2b, inset 0 1px 0 #fff}
+.card:active{transform:translateY(0)}
+.card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.card .thumb{position:relative;overflow:hidden;border-radius:9px;background:#fff;box-shadow:inset 0 0 0 1px #e6edf8}
+.rpt .thumb{aspect-ratio:3/4}
+.mdl .thumb{aspect-ratio:auto}
+.card img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;
+  opacity:0;transition:opacity .25s ease;pointer-events:none;-webkit-user-drag:none;user-select:none}
+.card img.on{opacity:1}
+.card .cap{display:flex;align-items:center;gap:7px;padding:8px 4px 2px}
+.card .num{font-size:10px;font-weight:800;color:#fff;background:#94a3b8;border-radius:5px;
+  padding:1px 5px;font-variant-numeric:tabular-nums}
+.card .tt{font-size:11.5px;font-weight:600;color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.foot{font-size:11px;color:var(--muted);padding-top:6px;border-top:1px solid #ffffffb0}
+
+/* viewer */
+.lb{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:12px;padding:24px;background:#0b1b4ad6;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+.lb[hidden]{display:none}
+.lb-bar{display:flex;align-items:center;gap:12px;color:#fff;font-size:12.5px;max-width:min(1100px,94vw);width:100%}
+.lb-bar .lb-t{font-weight:600}
+.lb-bar .lb-c{margin-left:auto;color:#c9d6ee;font-variant-numeric:tabular-nums}
+.lb-x{border:0;cursor:pointer;width:30px;height:30px;border-radius:9px;background:#ffffff1f;color:#fff;font-size:14px;
+  display:grid;place-items:center}
+.lb-x:hover{background:#ffffff33}
+.lb-img{max-width:min(1100px,94vw);max-height:76vh;border-radius:10px;background:#fff;box-shadow:0 24px 60px #00000059;object-fit:contain}
+.lb-nav{position:fixed;top:50%;transform:translateY(-50%);width:42px;height:60px;border:0;border-radius:11px;
+  background:#ffffff1f;color:#fff;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb-nav:hover{background:#ffffff33}
+.lb-prev{left:16px}.lb-next{right:16px}
+.lb-msg{color:#c9d6ee;font-size:12px}
+
+.mdl .card img{height:auto;object-fit:fill;display:block}
+
+@media (max-width:1000px){.figs{grid-template-columns:repeat(2,1fr)}.rpt{grid-template-columns:repeat(3,1fr)}.mdl{columns:2}}
+@media (max-width:640px){
+  body{padding:16px 14px 30px}
+  .top h1{font-size:17px}.pill{margin-left:0;order:3}
+  .figs{grid-template-columns:repeat(2,1fr);gap:10px}
+  .fig b{font-size:18px}
+  .rpt{grid-template-columns:repeat(2,1fr)}.mdl{columns:1}
+  .lb-nav{width:34px;height:48px}
+}
+</style></head><body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="mark"><svg viewBox="0 0 24 24" aria-label="OYO"><path d="M19.843 16.185C22.135 16.185 24 14.307 24 12c0-2.309-1.865-4.185-4.157-4.185-2.293 0-4.158 1.876-4.158 4.185 0 2.307 1.865 4.185 4.158 4.185zm0-5.677c.817 0 1.482.67 1.482 1.492s-.666 1.49-1.483 1.49A1.488 1.488 0 0 1 18.36 12c0-.824.665-1.493 1.482-1.493zM4.157 16.185c2.293 0 4.158-1.878 4.158-4.185 0-2.309-1.865-4.185-4.158-4.185C1.866 7.815 0 9.691 0 12c0 2.307 1.866 4.185 4.157 4.185zm0-5.677c.818 0 1.483.67 1.483 1.492s-.665 1.49-1.483 1.49A1.488 1.488 0 0 1 2.677 12c0-.824.664-1.493 1.48-1.493zm7.84-.094L10.722 7.87H7.733l2.791 5.564v2.62h2.948v-2.62l2.791-5.564h-2.99l-1.275 2.544Z"/></svg></div>
+    <div>
+      <h1>Oravel Stays Limited</h1>
+      <p>IPO research report &amp; financial model · OYO / PRISM</p>
+    </div>
+    <div class="pill">Base case ₹8.50 against the ₹13.00 cap</div>
+  </div>
+
+  <p class="lead glass">IPO initiation note and the model behind it. A <b>₹3,350 crore</b> fresh issue at <b>₹12.00–13.00</b> per share; the base case values the shares at <b>₹8.50</b>, 34.6% below the top of the band.</p>
+
+  <div class="figs" id="figs"></div>
+
+  <section class="block">
+    <div class="bhead"><h2>Report</h2><span class="meta">7 pages</span></div>
+    <p class="desc">Business and industry, operating results and earnings quality, cash flow and leverage, the three-scenario DCF, a sensitivity grid and trading comparables.</p>
+    <div class="grid rpt" id="rpt"></div>
+  </section>
+
+  <section class="block">
+    <div class="bhead"><h2>Model</h2><span class="meta">9 tabs</span></div>
+    <p class="desc">Inputs, restated history, operating KPIs, the debt and IPO bridge, a CAPM WACC, the three-scenario DCF with its sensitivity grid, and trading comparables.</p>
+    <div class="mdl" id="mdl"></div>
+  </section>
+
+  <p class="foot">View only. Pages open in this window; no file is offered for download.</p>
+</div>
+
+<div class="lb" id="lb" hidden>
+  <div class="lb-bar">
+    <span class="lb-t" id="lbT"></span>
+    <span class="lb-c" id="lbC"></span>
+    <button class="lb-x" id="lbX" aria-label="Close">✕</button>
+  </div>
+  <img class="lb-img" id="lbI" alt="">
+  <button class="lb-nav lb-prev" id="lbP" aria-label="Previous">‹</button>
+  <button class="lb-nav lb-next" id="lbN" aria-label="Next">›</button>
+</div>
+
+<script>
+const FIGS = [
+  ['Exchange price band','₹12.00–13.00','posted by NSE and BSE'],
+  ['Maximum fresh issue','₹3,350 cr','100% fresh, no offer for sale'],
+  ['Base case value','₹8.50','per share, 34.6% below the ₹13 cap'],
+  ['Bear / bull','₹3.50 / ₹14.29','scenario estimates per share'],
+  ['Discount rate','13.26%','WACC, with 4.00% terminal growth'],
+  ['FY26 revenue','₹9,358 cr','+49.7% on FY25'],
+  ['Reported PAT','₹994.18 cr','includes a ₹677.64 cr deferred tax credit'],
+  ['PAT excluding the credit','₹316.54 cr','profit after removing that credit']
+];
+
+const REPORT = [
+  ['report-1.jpg64','Investment view'],
+  ['report-2.jpg64','Business & industry'],
+  ['report-3.jpg64','Operating results'],
+  ['report-4.jpg64','Cash flow & offering'],
+  ['report-5.jpg64','DCF & scenarios'],
+  ['report-6.jpg64','Sensitivity & peers'],
+  ['report-7.jpg64','Sources & definitions']
+];
+
+const MODEL = [
+  ['model-1.jpg64','Summary'],
+  ['model-2.jpg64','Inputs'],
+  ['model-3.jpg64','Financial History'],
+  ['model-4.jpg64','Operating KPIs'],
+  ['model-5.jpg64','Debt and IPO'],
+  ['model-6.jpg64','WACC'],
+  ['model-7.jpg64','Forecast and DCF'],
+  ['model-8.jpg64','Sensitivity'],
+  ['model-9.jpg64','Trading Comparables']
+];
+
+const GROUPS = { report: REPORT, model: MODEL };
+const cache = {};
+
+// key figures
+document.getElementById('figs').innerHTML = FIGS.map(([k,v,n],i) =>
+  `<div class="fig glass${i===2?' hot':''}"><span class="k">${k}</span><b>${v}</b><small>${n}</small></div>`
+).join('');
+
+// cards
+function cards(host, items, group){
+  host.innerHTML = items.map(([file,title],i) =>
+    `<button class="card" data-g="${group}" data-i="${i}" aria-label="Open ${title}">
+       <div class="thumb"><img data-src="${file}" alt="${title} preview"></div>
+       <div class="cap"><span class="num">${String(i+1).padStart(2,'0')}</span><span class="tt">${title}</span></div>
+     </button>`).join('');
+}
+cards(document.getElementById('rpt'), REPORT, 'report');
+cards(document.getElementById('mdl'), MODEL, 'model');
+
+// lazy decode of the base64 previews
+async function load(img){
+  if (img.dataset.done) return;
+  img.dataset.done = '1';
+  const f = img.dataset.src;
+  try {
+    if (!cache[f]) {
+      const r = await fetch(f, {cache:'force-cache'});
+      if (!r.ok) throw new Error(r.status);
+      cache[f] = 'data:image/jpeg;base64,' + (await r.text()).trim();
+    }
+    img.src = cache[f];
+    img.addEventListener('load', () => img.classList.add('on'), {once:true});
+  } catch (e) {
+    img.dataset.done = '';
+  }
+}
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting) { load(e.target); io.unobserve(e.target); } });
+}, {rootMargin:'500px'});
+document.querySelectorAll('.card img').forEach(img => io.observe(img));
+
+// viewer
+const lb = document.getElementById('lb'), lbI = document.getElementById('lbI'),
+      lbT = document.getElementById('lbT'), lbC = document.getElementById('lbC');
+let cur = {group:'report', i:0};
+function show(group, i){
+  const items = GROUPS[group];
+  cur = {group, i:(i + items.length) % items.length};
+  const [file, title] = items[cur.i];
+  lb.hidden = false;
+  lbT.textContent = title;
+  lbC.textContent = (cur.i+1) + ' / ' + items.length;
+  lbI.removeAttribute('src');
+  loadImg(file).then(src => { if (src) lbI.src = src; });
+}
+async function loadImg(f){
+  try {
+    if (!cache[f]) {
+      const r = await fetch(f, {cache:'force-cache'});
+      if (!r.ok) return null;
+      cache[f] = 'data:image/jpeg;base64,' + (await r.text()).trim();
+    }
+    return cache[f];
+  } catch(e){ return null; }
+}
+function close(){ lb.hidden = true; lbI.removeAttribute('src'); }
+
+document.addEventListener('click', e => {
+  const c = e.target.closest('.card');
+  if (c) show(c.dataset.g, +c.dataset.i);
+});
+document.getElementById('lbX').onclick = close;
+document.getElementById('lbP').onclick = () => show(cur.group, cur.i-1);
+document.getElementById('lbN').onclick = () => show(cur.group, cur.i+1);
+lb.addEventListener('click', e => { if (e.target === lb) close(); });
+document.addEventListener('keydown', e => {
+  if (lb.hidden) return;
+  if (e.key === 'Escape') close();
+  else if (e.key === 'ArrowLeft') show(cur.group, cur.i-1);
+  else if (e.key === 'ArrowRight') show(cur.group, cur.i+1);
+});
+// previews are view-only
+['contextmenu','dragstart'].forEach(ev => document.addEventListener(ev, e => {
+  if (e.target.tagName === 'IMG') e.preventDefault();
+}));
+</script>
+</body></html>
