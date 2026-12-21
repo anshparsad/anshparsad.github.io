@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oravel Stays (OYO): IPO research and financial model</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+ --ink:#14264d; --ink2:#33456b; --muted:#5d6c8f; --line:#ffffffcc;
+ --acc:#2563eb; --oyo:#ee2e24;
+ --glass:linear-gradient(160deg,#ffffffc4,#eaf1fbb4);
+ --bd:1px solid #ffffffd0;
+ --sh:0 10px 30px #1e3a8a1f, inset 0 1px 0 #fff;
+}
+html{-webkit-text-size-adjust:100%}
+body{font:13px/1.5 'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;color:var(--ink);
+ background:#eef3fb;min-height:100vh;overflow-x:hidden;padding:22px 26px 40px;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background:radial-gradient(52% 44% at 8% 0%,#ffffff 0%,#ffffff00 62%),
+ radial-gradient(46% 40% at 96% 6%,#dbe9ff 0%,#dbe9ff00 66%),
+ radial-gradient(60% 50% at 78% 96%,#ffe9e6 0%,#ffe9e600 62%),
+ linear-gradient(170deg,#f7faff,#e9f0fa 55%,#f4f7fd)}
+.wrap{max-width:1180px;margin:0 auto}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.mark{width:46px;height:46px;border-radius:12px;background:var(--oyo);color:#fff;display:grid;place-items:center;
+ font-weight:700;font-size:15px;box-shadow:0 8px 20px #ee2e2433}
+.top h1{font-size:21px;letter-spacing:-.2px}
+.top .sub{color:var(--muted);font-size:12px}
+.pill{margin-left:auto;background:#fff;border:var(--bd);border-radius:999px;padding:7px 14px;font-weight:600;
+ font-size:12px;color:var(--ink2);box-shadow:var(--sh)}
+.lead{background:var(--glass);border:var(--bd);border-radius:16px;padding:16px 18px;box-shadow:var(--sh);
+ color:var(--ink2);font-size:13.5px;margin-bottom:14px}
+.lead b{color:var(--ink)}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 10px}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.fig{background:var(--glass);border:var(--bd);border-radius:14px;padding:13px 14px;box-shadow:var(--sh)}
+.fig span{display:block;font-size:11px;color:var(--muted);margin-bottom:3px}
+.fig b{display:block;font-size:21px;letter-spacing:-.4px}
+.fig i{display:block;font-style:normal;font-size:11px;color:var(--muted);margin-top:3px}
+table{width:100%;border-collapse:collapse;background:var(--glass);border-radius:14px;overflow:hidden;
+ box-shadow:var(--sh);border:var(--bd);font-size:12.5px}
+th{text-align:left;padding:10px 12px;background:#14264d;color:#fff;font-weight:600;font-size:11.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+td{padding:9px 12px;border-top:1px solid #dbe4f5}
+tr:nth-child(even) td{background:#f4f7fd66}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--glass);border:var(--bd);border-radius:16px;padding:16px 18px;box-shadow:var(--sh)}
+.card h3{font-size:15px;margin-bottom:4px}
+.card p{color:var(--ink2);font-size:12.5px;margin-bottom:10px}
+.rpt,.mdl{display:grid;gap:10px}
+.rpt{grid-template-columns:repeat(4,1fr)}
+.mdl{grid-template-columns:repeat(4,1fr)}
+.pv{border:1px solid #dbe4f5;border-radius:10px;overflow:hidden;background:#fff;cursor:pointer;
+ display:flex;flex-direction:column;transition:transform .15s ease, box-shadow .15s ease}
+.pv:hover{transform:translateY(-2px);box-shadow:0 12px 24px #1e3a8a22}
+.pv .im{aspect-ratio:3/4;background:#eef3fb;display:grid;place-items:center;overflow:hidden}
+.pv img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.pv .cap{padding:7px 9px;font-size:11px;color:var(--ink2);border-top:1px solid #eaf0fa;display:flex;gap:6px}
+.pv .cap em{font-style:normal;color:var(--muted)}
+.foot{margin-top:18px;color:var(--muted);font-size:11.5px;line-height:1.6}
+@media(max-width:1000px){.figs{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}
+ .rpt,.mdl{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){body{padding:16px 14px 30px}.top h1{font-size:17px}.pill{margin-left:0}
+ .fig b{font-size:18px}.rpt,.mdl{grid-template-columns:repeat(2,1fr)}}
+#lb[hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="mark">OYO</div>
+    <div>
+      <h1>Oravel Stays Limited</h1>
+      <div class="sub">IPO research report &amp; financial model &middot; OYO / PRISM &middot; NSE: PRISMOYO</div>
+    </div>
+    <div class="pill">Base case &#8377;9.15 against the &#8377;13.00 issue price</div>
+  </div>
+
+  <div class="lead">
+    A &#8377;3,350 crore fresh issue at &#8377;12.00&ndash;13.00 per share, priced at <b>&#8377;13.00</b> on 18 December 2026.
+    The model values the shares at <b>&#8377;9.15</b> on the post-issue share count, <b>29.6% below the issue price</b>.
+    The shares listed at &#8377;13.50 and closed at <b>&#8377;15.10</b> on 21 December, a market capitalisation of &#8377;26,665 crore.
+  </div>
+
+  <h2>Key figures</h2>
+  <div class="figs" id="figs"></div>
+
+  <h2>Post-listing record</h2>
+  <table>
+    <tr><th>Date and measure</th><th style="text-align:right">Value</th><th>Source</th></tr>
+    <tr><td>Issue price</td><td class="n">&#8377;13.00</td><td>NSE and BSE; CNBC-TV18</td></tr>
+    <tr><td>Listing, 18 December 2026</td><td class="n">&#8377;13.50</td><td>NSE and BSE</td></tr>
+    <tr><td>Day-one high</td><td class="n">&#8377;16.20</td><td>NSE session data</td></tr>
+    <tr><td>Close, 18 December</td><td class="n">&#8377;14.68</td><td>NSE end-of-day</td></tr>
+    <tr><td>Close, 21 December 2026</td><td class="n">&#8377;15.10</td><td>NDTV Profit; StockExact</td></tr>
+    <tr><td>Market capitalisation</td><td class="n">&#8377;26,665 cr</td><td>StockExact, at &#8377;15.10</td></tr>
+    <tr><td>Free float</td><td class="n">8.5%</td><td>Shareholding filing of 17 December 2026</td></tr>
+  </table>
+
+  <h2>What &#8377;13 per share requires</h2>
+  <table>
+    <tr><th>Lever, moved on its own</th><th style="text-align:right">Base case</th><th style="text-align:right">Needed for &#8377;13</th><th>Assessment</th></tr>
+    <tr><td>WACC</td><td class="n">13.26%</td><td class="n">10.94%</td><td>Not credible</td></tr>
+    <tr><td>Terminal growth</td><td class="n">4.00%</td><td class="n">6.95%</td><td>Not credible</td></tr>
+    <tr><td>Terminal EBITDA margin</td><td class="n">30.00%</td><td class="n">37.24%</td><td>Stretched</td></tr>
+    <tr><td>First-year revenue growth</td><td class="n">18.00%</td><td class="n">26.53%</td><td>Arguable</td></tr>
+    <tr><td>Lease cash as % of revenue</td><td class="n">10.00%</td><td class="n">3.94%</td><td>Not credible</td></tr>
+  </table>
+  <div class="lead" style="margin-top:12px">
+    No single lever is credible on its own. Taken together they are: growth of 22% falling to 10%, an EBITDA margin rising to 32%,
+    lease cash at 9.5% of revenue, a 12.0% WACC and 3.0% terminal growth reproduce <b>&#8377;13.00</b> exactly.
+    Four of those moves lift the value above the issue price; the fifth has to come down to bring it back.
+  </div>
+
+  <h2>The two artefacts</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Report</h3>
+      <p>13 pages: investment view, business and industry, the historical record line by line, every assumption with its source and reason,
+      the cash flow build, two sensitivity grids, the &#8377;13 case, why the market cleared at &#8377;13, and an appendix listing all 23 errors in the earlier edition.</p>
+      <div class="rpt" id="rpt"></div>
+    </div>
+    <div class="card">
+      <h3>Model</h3>
+      <p>15 tabs: inputs with sources and reasons, restated history, operating KPIs, the post-issue bridge, a CAPM WACC, the three-scenario DCF,
+      both sensitivity grids, the &#8377;13 case, comparables, the error log and a verification record. Every forecast line is a formula.</p>
+      <div class="mdl" id="mdl"></div>
+    </div>
+  </div>
+
+  <div class="foot">
+    View only. Pages open in this window; no file is offered for download.<br>
+    Historical figures are the issuer's restated consolidated numbers from the Red Herring Prospectus dated 5 December 2026.
+    Forecasts and discount rates are analyst assumptions, each stated with its reason. Market prices were read on 21 December 2026.
+    Valuation only; no Buy or Sell recommendation is expressed.
+  </div>
+</div>
+
+<div id="lb" hidden style="position:fixed;inset:0;background:#0b1220f2;display:grid;place-items:center;z-index:50">
+  <button id="lbX" style="position:absolute;top:18px;right:18px;border:0;width:34px;height:34px;border-radius:10px;background:#ffffff1f;color:#fff;font-size:16px;cursor:pointer">&#10005;</button>
+  <img id="lbI" alt="" style="max-width:min(1050px,92vw);max-height:82vh;border-radius:10px;background:#fff">
+</div>
+
+<script>
+const FIGS = [
+  ['Base case','\u20B99.15','post-issue basis, 29.6% below \u20B913'],
+  ['Bear / bull','\u20B94.89 / \u20B914.11','scenario values per share'],
+  ['Discount rate','13.26%','WACC, with 4.00% terminal growth'],
+  ['FY26 revenue','\u20B99,358 cr','+49.7% on FY25'],
+  ['Reported PAT','\u20B9994.18 cr','includes a \u20B9677.64 cr deferred tax credit'],
+  ['PAT excluding the credit','\u20B9316.54 cr','profit after removing that credit'],
+  ['Market, 21 Dec 2026','\u20B915.10','\u20B926,665 cr market capitalisation'],
+  ['Subscription','1.74x','2.64x in the retail portion']
+];
+const REPORT = [['report-1.jpg64','Cover'],['report-2.jpg64','Executive summary'],['report-3.jpg64','Cash flow build'],['report-4.jpg64','What \u20B913 requires']];
+const MODEL  = [['model-1.jpg64','Summary'],['model-2.jpg64','Forecast and DCF'],['model-3.jpg64','Sensitivity'],['model-4.jpg64','Rs 13 Case']];
+const GROUPS = {report:REPORT, model:MODEL};
+const cache = {};
+
+document.getElementById('figs').innerHTML = FIGS.map(([k,v,n]) =>
+  `<div class="fig"><span>${k}</span><b>${v}</b><i>${n}</i></div>`).join('');
+
+function cards(host, items, group){
+  host.innerHTML = items.map(([file,title],i) =>
+    `<div class="pv" data-g="${group}" data-i="${i}">
+       <div class="im"><img data-src="${file}" alt="${title}"></div>
+       <div class="cap"><em>${String(i+1).padStart(2,'0')}</em> ${title}</div>
+     </div>`).join('');
+}
+cards(document.getElementById('rpt'), REPORT, 'report');
+cards(document.getElementById('mdl'), MODEL, 'model');
+
+async function load(img){
+  if(img.dataset.done === '1') return;
+  img.dataset.done = '1';
+  const f = img.dataset.src;
+  try{
+    if(!cache[f]){
+      const r = await fetch(f, {cache:'force-cache'});
+      if(!r.ok) throw new Error(r.status);
+      cache[f] = 'data:image/jpeg;base64,' + (await r.text()).trim();
+    }
+    img.src = cache[f];
+  }catch(e){ img.dataset.done = ''; }
+}
+const thumbs = [...document.querySelectorAll('.pv img')];
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { if(e.isIntersecting){ load(e.target); io.unobserve(e.target); } });
+}, {rootMargin:'600px'});
+thumbs.forEach(img => io.observe(img));
+thumbs.forEach(load);
+
+const lb = document.getElementById('lb'), lbI = document.getElementById('lbI');
+function show(group, i){
+  const items = GROUPS[group];
+  const [file] = items[(i + items.length) % items.length];
+  lb.hidden = false;
+  lbI.removeAttribute('src');
+  if(cache[file]) lbI.src = cache[file];
+  else fetch(file).then(r => r.text()).then(t => { lbI.src = 'data:image/jpeg;base64,' + t.trim(); });
+}
+document.addEventListener('click', e => {
+  const c = e.target.closest('.pv');
+  if(c) show(c.dataset.g, +c.dataset.i);
+});
+document.getElementById('lbX').onclick = () => { lb.hidden = true; lbI.removeAttribute('src'); };
+lb.addEventListener('click', e => { if(e.target === lb){ lb.hidden = true; lbI.removeAttribute('src'); } });
+document.addEventListener('keydown', e => { if(e.key === 'Escape'){ lb.hidden = true; lbI.removeAttribute('src'); } });
+['contextmenu','dragstart'].forEach(ev => document.addEventListener(ev, e => {
+  if(e.target.tagName === 'IMG') e.preventDefault();
+}));
+</script>
+</body>
+</html>
