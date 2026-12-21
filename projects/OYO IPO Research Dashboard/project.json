@@ -1,12 +1,12 @@
 {
  "title": "OYO IPO Research Dashboard",
- "description": "IPO research on Oravel Stays Limited (OYO / PRISM): a \u20b93,350 crore fresh issue at \u20b912-13, restated FY24-FY26 financials, earnings quality, a three-scenario DCF and a CAPM-based WACC.",
+ "description": "IPO research on Oravel Stays Limited (OYO / PRISM): a ₹3,350 crore fresh issue at ₹12-13, restated FY24-FY26 financials, earnings quality, a three-scenario DCF and a CAPM-based WACC. Base case ₹9.15 against the ₹13.00 issue price.",
  "tags": [
-  "Equity Research",
-  "IPO",
-  "Valuation",
-  "Dashboard"
+ "Equity Research",
+ "IPO",
+ "Valuation",
+ "Dashboard"
  ],
  "main": "dashboard.html",
- "date": "2026-12-14"
+ "date": "2026-12-21"
 }
