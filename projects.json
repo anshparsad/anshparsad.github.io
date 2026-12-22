@@ -1,5 +1,28 @@
 [
  {
+  "id": "Oracle Three-Statement Dashboard",
+  "logoFile": "Oracle Three-Statement Dashboard/logo.svg",
+  "logo": "",
+  "title": "Oracle Three-Statement Dashboard",
+  "main": "Oracle Three-Statement Dashboard/dashboard.html",
+  "description": "Three-statement model for Oracle Corporation (NYSE: ORCL): FY2023-FY2026 filings and the first half of fiscal 2027, an income statement, balance sheet and cash flow that tie, and a forecast where capital expenditure consumes cash and debt funds the gap.",
+  "tags": [
+   "Three-Statement Model",
+   "Financial Modelling",
+   "Cloud",
+   "Dashboard"
+  ],
+  "date": "2026-12-22",
+  "files": [
+   {
+    "name": "dashboard.html",
+    "path": "Oracle Three-Statement Dashboard/dashboard.html",
+    "size": 12737,
+    "modified": "2026-12-22T00:00:00.000Z"
+   }
+  ]
+ },
+ {
   "id": "Micron DCF Valuation Dashboard",
   "logoFile": "Micron DCF Valuation Dashboard/logo.svg",
   "logo": "",
