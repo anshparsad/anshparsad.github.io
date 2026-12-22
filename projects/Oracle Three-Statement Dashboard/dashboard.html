@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>Oracle Corporation (ORCL): three-statement model</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1A1A1A;--ink2:#2b2b2b;--muted:#5f6368;--acc:#C74634;
+--glass:linear-gradient(160deg,#ffffffd0,#eef4fbc4);--bd:1px solid #ffffffd8;
+--sh:0 10px 30px #0000000f, inset 0 1px 0 #fff}
+body{font:13px/1.55 'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;color:var(--ink);
+background:#f2efee;min-height:100vh;padding:22px 26px 40px;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+background:radial-gradient(52% 44% at 8% 0%,#fff 0%,#ffffff00 62%),
+radial-gradient(46% 40% at 96% 6%,#f6ddd8 0%,#f6ddd800 66%),
+radial-gradient(60% 50% at 78% 96%,#fbeeeb 0%,#fbeeeb00 62%),
+linear-gradient(170deg,#fbfcfb,#f4f0ef 55%,#faf8f7)}
+.wrap{max-width:1120px;margin:0 auto}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.mark{width:104px;height:52px;border-radius:14px;background:#fff;display:grid;place-items:center;flex:none;
+box-shadow:0 6px 18px #00000014, inset 0 0 0 1px #e6edf8}
+.mark svg{width:92px;height:26px;fill:#C74634}
+.top h1{font-size:19px;font-weight:700;letter-spacing:-.2px}
+.top p{font-size:12px;color:var(--muted);margin-top:1px}
+.pill{margin-left:auto;font-size:12px;font-weight:700;padding:8px 14px;border-radius:99px;color:#5a1a12;
+background:linear-gradient(160deg,#fbe4df,#f3c9c1);border:1px solid #e8a99d;white-space:nowrap}
+.glass{background:var(--glass);border:var(--bd);border-radius:16px;box-shadow:var(--sh);
+backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4)}
+.lead{padding:14px 18px;font-size:13px;color:var(--ink2)}
+.lead b{color:var(--ink);font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 26px}
+.fig{padding:13px 15px}
+.fig .k{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.fig b{display:block;font-size:22px;font-weight:700;letter-spacing:-.3px;margin:5px 0 3px;font-variant-numeric:tabular-nums}
+.fig small{display:block;font-size:11px;color:var(--muted)}
+.fig.hot b{color:#0b7a3b}
+.block{margin-bottom:26px}
+.bhead{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.bhead h2{font-size:14.5px;font-weight:700}
+.desc{font-size:12px;color:var(--muted);margin-bottom:12px;max-width:820px}
+.card{padding:16px 18px}
+ul{margin:6px 0 0 16px} li{margin-bottom:5px;color:var(--ink2)}
+.tbl{width:100%;border-collapse:collapse;font-size:11.5px;font-variant-numeric:tabular-nums}
+.tbl th{text-align:right;font-weight:700;color:#fff;background:#1A1A1A;padding:6px 8px;font-size:10.5px}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl td{padding:5px 8px;border-bottom:1px solid #e6edf6;color:#22304d;text-align:right}
+.tbl tr:last-child td{font-weight:700;border-bottom:none}
+.chart{width:100%;height:auto;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.src{font-size:11px;color:var(--muted);line-height:1.6}
+.foot{font-size:11px;color:var(--muted);padding-top:10px;border-top:1px solid #ffffffb0;margin-top:6px}
+@media (max-width:820px){.figs{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<div class="top">
+  <div class="mark"><svg viewBox="0 0 231 30" xmlns="http://www.w3.org/2000/svg"><path d='M99.61,19.52h15.24l-8.05-13L92,30H85.27l18-28.17a4.29,4.29,0,0,1,7-.05L128.32,30h-6.73l-3.17-5.25H103l-3.36-5.23m69.93,5.23V0.28h-5.72V27.16a2.76,2.76,0,0,0,.85,2,2.89,2.89,0,0,0,2.08.87h26l3.39-5.25H169.54M75,20.38A10,10,0,0,0,75,.28H50V30h5.71V5.54H74.65a4.81,4.81,0,0,1,0,9.62H58.54L75.6,30h8.29L72.43,20.38H75M14.88,30H32.15a14.86,14.86,0,0,0,0-29.71H14.88a14.86,14.86,0,1,0,0,29.71m16.88-5.23H15.26a9.62,9.62,0,0,1,0-19.23h16.5a9.62,9.62,0,1,1,0,19.23M140.25,30h17.63l3.34-5.23H140.64a9.62,9.62,0,1,1,0-19.23h16.75l3.38-5.25H140.25a14.86,14.86,0,1,0,0,29.71m69.87-5.23a9.62,9.62,0,0,1-9.26-7h24.42l3.36-5.24H200.86a9.61,9.61,0,0,1,9.26-7h16.76l3.35-5.25h-20.5a14.86,14.86,0,0,0,0,29.71h17.63l3.35-5.23h-20.6' transform='translate(-0.02 0)' style='fill:#C74634'/></svg></div>
+  <div><h1>Oracle Corporation (NYSE: ORCL)</h1><p>Three-statement model &middot; December 2026 &middot; USD millions unless stated</p></div>
+  <div class="pill">FY2027E &middot; revenue $86.9bn &middot; free cash flow ($36.9bn)</div>
+</div>
+<div class="lead glass">Revenue up a third, and a balance sheet paying for it. At <b>$120.98</b> the shares are valued on a business that grows revenue 29% in fiscal 2027 and still consumes <b>$36.9bn</b> of cash doing it. Net debt goes from $98.3bn to <b>$141.9bn</b> in one year.</div>
+<div class="figs"><div class="fig glass "><span class="k">Share price</span><b>$120.98</b><small>NYSE close, 22 December 2026</small></div><div class="fig glass hot"><span class="k">FY2027E revenue</span><b>$86.9bn</b><small>+29% growth</small></div><div class="fig glass "><span class="k">FY2027E free cash flow</span><b>($36.9bn)</b><small>capex 110% of revenue</small></div><div class="fig glass "><span class="k">Net debt, FY2027E</span><b>$141.9bn</b><small>from $98.3bn</small></div></div>
+
+<div class="block"><div class="bhead"><h2>The argument</h2></div>
+<div class="card glass"><ul><li>First-half fiscal 2027 revenue grew 34% to $41.4bn and operating income grew 57% to $14.2bn, driven by cloud infrastructure sold to AI customers.</li><li>Net income rose 7% to $9.7bn. Interest expense doubled to $3.4bn: debt has gone from $92.6bn to $134.9bn in six months.</li><li>Capital expenditure was $59.3bn in the first half, against $67.4bn of revenue for the whole of fiscal 2026. Free cash flow was negative $29.8bn.</li><li>Our forecast has free cash flow negative again in fiscal 2027 at $36.9bn, funded with $41.0bn of new debt. Net debt reaches $155bn by fiscal 2028.</li><li>Fiscal 2029 is the first year the business funds itself: free cash flow turns positive at $27.8bn as capital expenditure falls to 45% of revenue.</li></ul></div></div>
+
+<div class="block"><div class="bhead"><h2>Revenue forecast</h2><span class="desc">FY2027E combines the reported first half with two quarters at the Q2 run rate</span></div>
+<div class="card glass"><svg viewBox="0 0 760 210" class="chart" role="img"><line x1="0" y1="184" x2="760" y2="184" stroke="#dbe4f0"/><rect x="103.6" y="20.0" width="115.2" height="164.0" rx="3" fill="#C74634" opacity="0.55"/><text x="161.2" y="14.0" text-anchor="middle" font-size="10" fill="#2b2b2b">86.9</text><text x="161.2" y="201" text-anchor="middle" font-size="9.5" fill="#5f6368">FY2027E</text><rect x="322.4" y="-16.2" width="115.2" height="200.2" rx="3" fill="#C74634" opacity="0.78"/><text x="380.0" y="-22.2" text-anchor="middle" font-size="10" fill="#2b2b2b">106.1</text><text x="380.0" y="201" text-anchor="middle" font-size="9.5" fill="#5f6368">FY2028E</text><rect x="541.2" y="-48.1" width="115.2" height="232.1" rx="3" fill="#C74634" opacity="1.00"/><text x="598.8" y="-54.1" text-anchor="middle" font-size="10" fill="#2b2b2b">123.0</text><text x="598.8" y="201" text-anchor="middle" font-size="9.5" fill="#5f6368">FY2029E</text></svg></div>
+<div style="height:12px"></div>
+<div class="card glass"><table class="tbl"><thead><tr><th>USD millions</th><th>FY2027E</th><th>FY2028E</th><th>FY2029E</th></tr></thead><tbody><tr><td>Revenue</td><td>86,937</td><td>106,064</td><td>123,034</td></tr><tr><td>Growth</td><td>29%</td><td>22%</td><td>16%</td></tr><tr><td>Operating income</td><td>26,081</td><td>29,698</td><td>33,219</td></tr><tr><td>Operating margin</td><td>30.0%</td><td>28.0%</td><td>27.0%</td></tr><tr><td>Net income</td><td>16,470</td><td>17,604</td><td>20,240</td></tr><tr><td>Diluted EPS ($)</td><td>5.60</td><td>5.99</td><td>6.88</td></tr><tr><td>Capital expenditure</td><td>95,631</td><td>74,244</td><td>55,365</td></tr><tr><td>Free cash flow</td><td>(36,911)</td><td>4,417</td><td>27,755</td></tr></tbody></table></div></div>
+
+<div class="block"><div class="bhead"><h2>Financial history</h2></div>
+<div class="card glass"><table class="tbl"><thead><tr><th>USD millions</th><th>FY2023</th><th>FY2024</th><th>FY2025</th><th>FY2026</th><th>H1 FY27</th></tr></thead><tbody><tr><td>Revenue</td><td>49,954</td><td>52,961</td><td>57,399</td><td>67,357</td><td>41,434</td></tr><tr><td>Growth</td><td></td><td>6%</td><td>8%</td><td>17%</td><td>34%</td></tr><tr><td>Operating income</td><td>13,093</td><td>15,353</td><td>17,678</td><td>20,606</td><td>14,158</td></tr><tr><td>Operating margin</td><td>26.2%</td><td>29.0%</td><td>30.8%</td><td>30.6%</td><td>34.2%</td></tr><tr><td>Net income</td><td>8,503</td><td>10,467</td><td>12,443</td><td>17,087</td><td>9,718</td></tr><tr><td>Diluted EPS ($)</td><td>3.07</td><td>3.71</td><td>4.34</td><td>5.83</td><td>3.14</td></tr><tr><td>Interest expense</td><td>3,505</td><td>3,514</td><td>3,578</td><td>4,599</td><td>3,400</td></tr><tr><td>Capital expenditure</td><td>8,695</td><td>6,866</td><td>21,215</td><td>55,663</td><td>59,324</td></tr><tr><td>Free cash flow</td><td>8,470</td><td>11,807</td><td>(394)</td><td>(23,686)</td><td>(29,814)</td></tr></tbody></table></div></div>
+
+<div class="block"><div class="bhead"><h2>Valuation</h2><span class="desc">Cash from operations, capital expenditure and the debt that funds the gap</span></div>
+<div class="two">
+<div class="card glass"><table class="tbl"><thead><tr><th>USD millions</th><th>FY2027E</th></tr></thead><tbody><tr><td>Cash from operations</td><td>58,720</td></tr><tr><td>Capital expenditure</td><td>(95,631)</td></tr><tr><td>Free cash flow</td><td>(36,911)</td></tr><tr><td>Dividends and buybacks</td><td>(7,500)</td></tr><tr><td>Cash before financing</td><td>(44,411)</td></tr><tr><td>Minimum cash required</td><td>30,428</td></tr><tr><td>Debt issued</td><td>40,955</td></tr><tr><td>Closing debt</td><td>175,806</td></tr><tr><td>Closing cash</td><td>30,428</td></tr><tr><td>Net debt</td><td>141,922</td></tr><tr><td>Net debt / EBITDA</td><td>2.1x</td></tr></tbody></table></div>
+<div class="card glass"><ul><li>Cash from operations $58.7bn in FY2027E</li><li>Capital expenditure $95.6bn, 110% of revenue</li><li>Debt issued $41.0bn to hold cash at 35% of revenue</li><li>Net debt / EBITDA 2.1x and falling after FY2028E</li></ul></div>
+</div></div>
+
+<div class="block"><div class="bhead"><h2>Scenarios</h2></div>
+<div class="figs"><div class="fig glass"><span class="k">FY2027E capex</span><b>$95.6bn</b><small>110% of revenue</small></div><div class="fig glass"><span class="k">FY2027E free cash flow</span><b>($36.9bn)</b><small>negative</small></div><div class="fig glass"><span class="k">FY2027E net debt</span><b>$141.9bn</b><small>from $98.3bn</small></div></div>
+<div class="card glass"><ul><li>If capex runs at 130% of revenue instead of 110%, free cash flow is $54bn worse and the debt requirement rises by the same amount.</li><li>If capex falls to 90%, free cash flow is close to breakeven in fiscal 2027.</li><li>The sensitivity that matters is the capex line, not the revenue line: a 10-point change in capex is worth more than a 5-point change in growth.</li></ul></div></div>
+
+<div class="block"><div class="bhead"><h2>Risks</h2></div>
+<div class="card glass"><ul><li>Execution: the capacity has to be delivered on time. Every quarter of delay pushes revenue out while depreciation and interest arrive on schedule.</li><li>Funding cost: debt is now $134.9bn and rising. A higher rate on refinancing goes straight to the interest line.</li><li>Customer concentration: the AI backlog is concentrated in a small number of very large customers, and their spending plans can change quickly.</li><li>Depreciation: property, plant and equipment of $152.8bn will produce a depreciation charge that grows faster than revenue for several years.</li></ul></div></div>
+
+<div class="block"><div class="bhead"><h2>Sources</h2></div>
+<div class="card glass src">Oracle FY2026 Form 10-K, year ended 31 May 2026, filed 22 June 2026.<br>Oracle Q2 FY2027 Form 10-Q, quarter ended 30 November 2026, filed 15 December 2026.<br>Oracle Q1 FY2027 Form 10-Q, quarter ended 31 August 2026, filed 11 September 2026.<br>SEC XBRL company facts for Oracle, CIK 0001341439, retrieved 22 December 2026.<br>Share price of $120.98 and beta of 1.96 from the Yahoo Finance chart API, 22 December 2026.</div></div>
+
+<div class="foot">Independent analytical exercise prepared for a portfolio. Not investment advice and not a solicitation. Forecasts are the author's projections, not company guidance. View only.</div>
+</div></body></html>
