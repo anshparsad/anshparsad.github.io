@@ -23,24 +23,6 @@
   ]
  },
  {
-  "id": "Salesforce DCF Valuation Dashboard",
-  "logoFile": "Salesforce DCF Valuation Dashboard/logo.svg",
-  "logo": "",
-  "title": "Salesforce DCF Valuation Dashboard",
-  "main": "Salesforce DCF Valuation Dashboard/dashboard.html",
-  "description": "",
-  "tags": [],
-  "date": "2026-12-21",
-  "files": [
-   {
-    "name": "dashboard.html",
-    "path": "Salesforce DCF Valuation Dashboard/dashboard.html",
-    "size": 22779,
-    "modified": "2026-12-21T17:35:27.971Z"
-   }
-  ]
- },
- {
   "id": "AMD Equity Research Dashboard",
   "logoFile": "AMD Equity Research Dashboard/logo.svg",
   "logo": "",
