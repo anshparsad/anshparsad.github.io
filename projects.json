@@ -1,5 +1,28 @@
 [
  {
+  "id": "Uber Equity Research Dashboard",
+  "logoFile": "Uber Equity Research Dashboard/logo.svg",
+  "logo": "",
+  "title": "Uber Equity Research Dashboard",
+  "main": "Uber Equity Research Dashboard/dashboard.html",
+  "description": "Equity research on Uber Technologies (NYSE: UBER): FY2022-FY2025 filings and nine months of fiscal 2026, a 20% bookings growth story against 11% reported revenue growth, a 13.0x EV/EBITDA valuation and a comparable company analysis against DoorDash, Lyft and Grab.",
+  "tags": [
+   "Equity Research",
+   "Comparable Companies",
+   "Platforms",
+   "Dashboard"
+  ],
+  "date": "2026-12-22",
+  "files": [
+   {
+    "name": "dashboard.html",
+    "path": "Uber Equity Research Dashboard/dashboard.html",
+    "size": 15728,
+    "modified": "2026-12-22T00:00:00.000Z"
+   }
+  ]
+ },
+ {
   "id": "Micron DCF Valuation Dashboard",
   "logoFile": "Micron DCF Valuation Dashboard/logo.svg",
   "logo": "",
